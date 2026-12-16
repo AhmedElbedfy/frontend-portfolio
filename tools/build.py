@@ -126,9 +126,9 @@ L.append("2. Add an entry for it in `tools/projects.json`.")
 L.append("3. Run `python3 tools/build.py` to refresh the showcase data and this README.\n")
 
 L.append("## 🧬 History\n")
-L.append("This repo merges six earlier repos with `git subtree`, so each project keeps its full commit history:")
+L.append("This repo merges nine earlier repos with `git subtree`, so each project keeps its full commit history:")
 L.append("`Route-Frontend-Diploma`, `while-learning-projects`, `Frontend-Mentor`, `Bondi-landing-page-template`, "
-         "`Rand-Route-temp` and `50-projects-challenge`.\n")
+         "`Rand-Route-temp`, `50-projects-challenge`, `MyReads`, `would-you-rather` and `Sentiment-Analyzer`.\n")
 
 L.append("## 👤 Author\n")
 L.append("**Ahmed Khaled**")

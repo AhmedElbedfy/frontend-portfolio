@@ -64,7 +64,7 @@ npm start
 
 ## 🚀 Deployment
 
-The production build lives in the `docs/` folder, so GitHub Pages can serve it straight from the `main` branch (Settings → Pages → Deploy from a branch → `main` / `docs`). Routes use `HashRouter` so page refreshes work on Pages.
+The production build lives in the `live/` folder of this project inside [frontend-portfolio](https://github.com/AhmedElbedfy/frontend-portfolio), which GitHub Pages serves at https://ahmedelbedfy.github.io/frontend-portfolio/react-apps/myreads/live/. Routes use `HashRouter` so page refreshes work on Pages.
 
 To publish a new version:
 
@@ -72,6 +72,6 @@ To publish a new version:
 npm install
 # Node 17 or newer needs the legacy OpenSSL flag for this older react-scripts
 NODE_OPTIONS=--openssl-legacy-provider npm run build
-rm -rf docs && cp -r build docs && touch docs/.nojekyll
-git add docs && git commit -m "Rebuild site" && git push
+rm -rf live && cp -r build live
+git add live && git commit -m "Rebuild MyReads" && git push
 ```

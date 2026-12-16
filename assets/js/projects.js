@@ -250,6 +250,20 @@ window.PORTFOLIO = {
               "live": false,
               "full": "courses/udacity-nanodegree/weather-journal-api",
               "code": "https://github.com/AhmedElbedfy/frontend-portfolio/tree/main/courses/udacity-nanodegree/weather-journal-api"
+            },
+            {
+              "title": "Sentiment Analyzer",
+              "path": "sentiment-analyzer",
+              "desc": "Express + MeaningCloud NLP app that rates a news article (needs Node and an API key)",
+              "tags": [
+                "Node",
+                "Express",
+                "Webpack",
+                "API"
+              ],
+              "live": false,
+              "full": "courses/udacity-nanodegree/sentiment-analyzer",
+              "code": "https://github.com/AhmedElbedfy/frontend-portfolio/tree/main/courses/udacity-nanodegree/sentiment-analyzer"
             }
           ]
         }
@@ -822,6 +836,36 @@ window.PORTFOLIO = {
               "code": "https://github.com/AhmedElbedfy/frontend-portfolio/tree/main/react-apps/trvl",
               "url": "react-apps/trvl/live/",
               "featured": true
+            },
+            {
+              "title": "MyReads",
+              "path": "myreads",
+              "desc": "Bookshelf app to sort books into shelves and search for more",
+              "tags": [
+                "React",
+                "Router",
+                "API"
+              ],
+              "livePath": "live",
+              "full": "react-apps/myreads",
+              "live": true,
+              "code": "https://github.com/AhmedElbedfy/frontend-portfolio/tree/main/react-apps/myreads",
+              "url": "react-apps/myreads/live/"
+            },
+            {
+              "title": "Would You Rather",
+              "path": "would-you-rather",
+              "desc": "Polling game with login, new questions and a leaderboard",
+              "tags": [
+                "React",
+                "Redux",
+                "Router"
+              ],
+              "livePath": "live",
+              "full": "react-apps/would-you-rather",
+              "live": true,
+              "code": "https://github.com/AhmedElbedfy/frontend-portfolio/tree/main/react-apps/would-you-rather",
+              "url": "react-apps/would-you-rather/live/"
             }
           ]
         }
@@ -829,8 +873,8 @@ window.PORTFOLIO = {
     }
   ],
   "stats": {
-    "projects": 50,
-    "live": 49,
+    "projects": 53,
+    "live": 51,
     "categories": 5
   }
 };
