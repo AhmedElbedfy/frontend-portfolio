@@ -52,7 +52,7 @@ cats = data["categories"]
 for ci, cat in enumerate(cats):
     last_cat = ci == len(cats) - 1
     top = cat["id"] + "/"
-    L.append(f'{"└──" if last_cat else "├──"} {top:<29}# {cat["title"]}')
+    L.append(f'{"└──" if last_cat else "├──"} {top:<31}# {cat["title"]}')
     pre = "    " if last_cat else "│   "
     # Group folders (skip a level when the group *is* the category folder)
     groups = cat["groups"]
@@ -61,7 +61,7 @@ for ci, cat in enumerate(cats):
         for gi, g in enumerate(groups):
             lg = gi == len(groups) - 1
             name = g["path"].split("/")[-1] + "/"
-            L.append(f'{pre}{"└──" if lg else "├──"} {name:<25}# {g["title"]} ({len(g["projects"])})')
+            L.append(f'{pre}{"└──" if lg else "├──"} {name:<27}# {g["title"]} ({len(g["projects"])})')
     else:
         names = [p["path"] + "/" for g in groups for p in g["projects"]]
         L.append(f'{pre}└── {", ".join(names[:3])} … ({len(names)} projects)')
