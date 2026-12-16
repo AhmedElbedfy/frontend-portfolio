@@ -1,52 +1,52 @@
-# Landing Page Project
+<h1 align="center">🧭 Landing Page: Manipulating the DOM</h1>
 
-## Table of Contents
+<p align="center">
+  A Udacity Front-End Nanodegree project that turns a static landing page into an interactive one using vanilla JavaScript.<br><br>
+  <a href="https://ahmedelbedfy.github.io/while-learning-projects/udacity/landing-page/"><strong>🌐 View it live →</strong></a>
+  <br><sub>(the live copy is hosted in my <a href="https://github.com/AhmedElbedfy/while-learning-projects">Learning Projects</a> site)</sub>
+</p>
 
-* [Description](#description)
-* [Instructions](#instructions)
-* [Function](#function)
-* [Student Note](#student-note)
+---
 
-## Description
+## ✨ Features
 
-this project is part of the Udacity course check instructions below and the Udacity website for more information https://www.udacity.com/
+| # | Feature | How it works |
+|:-:|---|---|
+| 1 | Dynamic navigation | The nav menu is built automatically from the page's sections |
+| 2 | Active section highlight | Uses `getBoundingClientRect()` to detect the section in view and highlight it and its nav link |
+| 3 | Smooth scroll to section | Clicking a nav item scrolls to its section with `scrollIntoView()` |
+| 4 | Collapsible sections | Each section can be collapsed and expanded |
+| 5 | Scroll-to-top button | Appears as you scroll down |
+| 6 | Auto-hiding navbar | The fixed navbar hides while you are not scrolling |
 
-## Instructions
+## 🛠️ Built with
 
-The starter project has some HTML and CSS styling to display a static version of the Landing Page project. You'll need to convert this project from a static project to an interactive one. This will require modifying the HTML and CSS files, but primarily the JavaScript file.
+- **HTML5**, **CSS3**
+- **Vanilla JavaScript** (DOM manipulation, scroll events)
 
-To get started, open `js/app.js` and start building out the app's functionality
+## 🗂️ Structure
 
-For specific, detailed instructions, look at the project instructions in the Udacity Classroom.
+```text
+landing-page/
+├── index.html
+├── css/
+│   └── styles.css
+└── js/
+    └── app.js     # All interactive behavior
+```
 
-## Function
+## 💻 Run locally
 
-Functionality added
+```bash
+git clone https://github.com/AhmedElbedfy/landing-page.git
+cd landing-page
+python3 -m http.server 8000
+# open http://localhost:8000
+```
 
-1. Build the navigation menu Automatically.
+## 📖 References I used
 
-2. Make sections collapsible.
-
-3. Add a scroll to top button on the page.
-
-4. Hide the fixed navigation bar while not scrolling.
-
-5. Add functionality to distinguish the section in view, And an active state to navigation items when a section is in the viewport.
-
-6. Add the functionality to scroll to sections.
-
- ## Student Note
- 
- I USE THIS PAGES IN ORDER TO COMPLATE THE PTOJECT
- 
- 1. I watch this video to understand how to determine if something in viewport or not.
- getBoundingClientRect() in JavaScript DOM: https://www.youtube.com/watch?v=MKpZadkuT-0
- 
- 2. I read this page to understand onscroll event listener.
- onscroll Event: https://www.w3schools.com/Jsref/event_onscroll.asp
- 
- 3. I read this page to see example of scroll to top button.
- How To Create a Scroll To Top Button: https://www.w3schools.com/howto/howto_js_scroll_to_top.asp
-
-4. I read this page to understand Element.scrollIntoView() method.
-Element.scrollIntoView(): https://developer.mozilla.org/en-US/docs/Web/API/Element/scrollIntoView 
+- [getBoundingClientRect() in JavaScript DOM](https://www.youtube.com/watch?v=MKpZadkuT-0)
+- [onscroll event (W3Schools)](https://www.w3schools.com/Jsref/event_onscroll.asp)
+- [How to create a scroll-to-top button (W3Schools)](https://www.w3schools.com/howto/howto_js_scroll_to_top.asp)
+- [Element.scrollIntoView() (MDN)](https://developer.mozilla.org/en-US/docs/Web/API/Element/scrollIntoView)
