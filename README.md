@@ -1,106 +1,63 @@
-# MyReads Project
+<h1 align="center">📚 MyReads</h1>
 
-This is my submission for the final assessment project for Udacity's React Fundamentals course.
-
-## Table of Contents
-
-- [Description](#myreads-project)
-- [Project Structure](#project-structure)
-- [Search Notes](#search-notes)
-- [Build Tools](#build-tools)
-- [Installation](#installation)
-- [To Run Project](#to-run-project)
-
-## Project Structure
-
-```bash
-├── CONTRIBUTING.md
-├── README.md - This file.
-├── SEARCH_TERMS.md # The whitelisted short collection of available search
-├── package.json # npm package manager file.
-├── public
-│   ├── favicon.ico
-│   └── index.html
-└── src
-    ├── App.css # Styles for your app.
-    ├── App.js # This is the root of the app.
-    ├── App.test.js
-    ├── BooksAPI.js # A JavaScript API for the provided Udacity backend.
-    ├── icons
-    │   ├── add.svg
-    │   ├── arrow-back.svg
-    │   └── arrow-drop-down.svg
-    ├── index.css # Global styles.
-    ├── index.js
-    └── Pages # page container.
-        ├── Components # components container.
-        ├── MainPage.js
-        └── SearchPage.js
-            ├── Books.js
-            ├── BookShelf.js
-            └── OpenSearchButton.js
-
-```
-
-## Search Notes
-
-The backend API uses a fixed set of cached search results and is limited to a particular set of search terms, which can be found in [SEARCH_TERMS.md](SEARCH_TERMS.md). That list of terms are the _only_ terms that will work with the backend, so don't be surprised if your searches for Basket Weaving or Bubble Wrap don't come back with any results.
-
-## Build Tools
-
-- HTML
-- CSS
-- JavaScript
-- React
-- [React Router Dom](https://reactrouter.com/web/guides/quick-start)
-- [Create React App](https://github.com/facebookincubator/create-react-app)
-
-## Installation
-
-Make sure Node and npm are installed from the terminal.
-
-```
-node -v
-npm -v
-```
-
-1. Move to the project folder
-
-```
-cd <project directory>
-```
-
-2. Clone the repo
-
-```
-git clone <repo>
-```
-
-3. Install npm
-
-```
-npm install
-```
-
-4. Start the project
-
-| Command | Action |
-| :-----: | :----: |
-
-
-### To Run Project
-
-**(Currently, prod mode allows you to see the results of the API fetch)**:
-
-- cd into your new folder and run in prod mode
-- `npm install`
-- `npm start to run the development server`
-- `npm run build to build production file`
-
-**Note:** The web page can be accessed with `localhost:8080`
-
-5. Open browser at http://localhost:8080/
+<p align="center">
+  A bookshelf app to sort books into <strong>Currently Reading</strong>, <strong>Want to Read</strong> and <strong>Read</strong>, and search for new ones.<br>
+  Final project for Udacity's <strong>React Fundamentals</strong> course.
+</p>
 
 ---
 
-Made with ❤️️ and javascript
+## ✨ Features
+
+- **Three shelves** on the main page, each listing its books with cover, title and authors.
+- **Move books** between shelves (or remove them) from a dropdown on each book.
+- **Search page** (`/search`) that queries the Udacity Books API as you type and shows each result's current shelf.
+- Shelf choices are saved on the backend, keyed to a token stored in your browser.
+
+> The backend only returns results for a fixed list of terms, listed in [SEARCH_TERMS.md](SEARCH_TERMS.md). Searching for anything else returns no books.
+
+## 🛠️ Built with
+
+- **React** (Create React App)
+- **React Router DOM**
+- **PropTypes**
+- Udacity's Books API (`src/BooksAPI.js`)
+
+## 🗂️ Structure
+
+```text
+src/
+├── App.js                 # Routes: / and /search
+├── BooksAPI.js            # getAll, get, update, search
+├── Pages/
+│   ├── MainPage.js        # The three shelves
+│   ├── SearchPage.js      # Search input and results
+│   └── Components/
+│       ├── BookShelf.js
+│       ├── Book.js
+│       └── OpenSearchButton.js
+└── icons/
+```
+
+The component tree is pictured in [`MyReads-Structre.png`](MyReads-Structre.png).
+
+## 💻 Run locally
+
+Requires Node.js and npm.
+
+```bash
+git clone https://github.com/AhmedElbedfy/MyReads.git
+cd MyReads
+npm install
+npm start
+# open http://localhost:3000
+```
+
+## 📡 Backend API
+
+| Method | Description |
+|---|---|
+| `getAll()` | All books on your shelves |
+| `get(bookId)` | One book's details |
+| `update(book, shelf)` | Move a book to `currentlyReading`, `wantToRead`, `read` or `none` |
+| `search(query)` | Books matching one of the allowed search terms |
