@@ -7,6 +7,18 @@
 
 ---
 
+## ⭐ Featured
+
+The projects I'd show first.
+
+| Project | What it is | Live demo | Code |
+|---|---|---|---|
+| **TRVL** | React travel site with a full-screen video hero, routed pages and a responsive nav. | [Open](https://ahmedelbedfy.github.io/frontend-portfolio/react-apps/trvl/live/) | [`react-apps/trvl`](react-apps/trvl) |
+| **Portfolio v1** | My first React portfolio: routed pages, scroll animations and project cards. | [Open](https://ahmedelbedfy.github.io/frontend-portfolio/react-apps/portfolio-v1/live/) | [`react-apps/portfolio-v1`](react-apps/portfolio-v1) |
+| **Bondi Landing Page** | A full multi-section agency design rebuilt pixel by pixel with Bootstrap 5. | [Open](https://ahmedelbedfy.github.io/frontend-portfolio/templates/bondi-landing-page/) | [`templates/bondi-landing-page`](templates/bondi-landing-page) |
+| **News Homepage** | Frontend Mentor news layout in CSS Grid, with a sliding mobile menu. | [Open](https://ahmedelbedfy.github.io/frontend-portfolio/challenges/frontend-mentor/news-homepage/) | [`challenges/frontend-mentor/news-homepage`](challenges/frontend-mentor/news-homepage) |
+| **Tip Calculator** | Bill splitter that updates as you type, with input checks and a reset. | [Open](https://ahmedelbedfy.github.io/frontend-portfolio/challenges/frontend-mentor/tip-calculator-app/) | [`challenges/frontend-mentor/tip-calculator-app`](challenges/frontend-mentor/tip-calculator-app) |
+
 ## 🗂️ Structure
 
 ```text

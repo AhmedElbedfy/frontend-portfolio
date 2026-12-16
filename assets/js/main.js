@@ -64,7 +64,7 @@
   }
   window.addEventListener("resize", function () { document.querySelectorAll(".preview").forEach(fit); });
 
-  function card(p, groupTitle) {
+  function card(p, groupTitle, big) {
     var preview;
     if (p.live) {
       preview = el("a", { class: "preview", href: p.url, target: "_blank", rel: "noopener", "aria-label": "Open " + p.title, "data-src": p.url, "data-title": p.title });
@@ -75,15 +75,27 @@
       ]);
     }
     preview.appendChild(el("span", { class: "badge", text: p.live ? "Live" : "Code" }));
+    if (p.featured && !big) preview.appendChild(el("span", { class: "badge star", text: "★ Featured" }));
 
     var tags = el("div", { class: "tags" }, p.tags.map(function (t) { return el("span", { class: "tag", text: t }); }));
     var actions = el("div", { class: "actions" }, [
       p.live ? el("a", { class: "live", href: p.url, target: "_blank", rel: "noopener", text: "Live demo" }) : null,
       el("a", { href: p.code, target: "_blank", rel: "noopener", text: "Code" })
     ]);
-    var c = el("article", { class: "card" }, [preview, el("div", { class: "body" }, [el("h4", { text: p.title }), el("p", { text: p.desc }), tags]), actions]);
+    var c = el("article", { class: "card" }, [preview, el("div", { class: "body" }, [big ? el("small", { class: "from", text: p.group }) : null, el("h4", { text: p.title }), el("p", { text: big ? p.pitch : p.desc }), tags]), actions]);
+    if (big) c.classList.add("card-big");
     c.dataset.search = (p.title + " " + p.desc + " " + p.tags.join(" ") + " " + groupTitle).toLowerCase();
     return c;
+  }
+
+  // Featured row: shown first, only under "All"; search still filters it.
+  if (data.featured && data.featured.length) {
+    nav.insertBefore(el("a", { href: "#featured", text: "Featured" }), nav.firstChild);
+    content.appendChild(el("section", { class: "category featured", id: "featured", "data-cat": "featured" }, [
+      el("header", null, [el("h2", { text: "⭐ Featured" }), el("span", { class: "count", text: data.featured.length + " projects" })]),
+      el("p", { text: "The projects I'd show first." }),
+      el("div", { class: "group" }, [el("div", { class: "grid grid-big" }, data.featured.map(function (p) { return card(p, p.group, true); }))])
+    ]));
   }
 
   // Build all sections once
@@ -110,6 +122,7 @@
     chips.querySelectorAll(".chip").forEach(function (b) { b.setAttribute("aria-selected", b.dataset.id === active ? "true" : "false"); });
     document.querySelectorAll(".category").forEach(function (sec) {
       var catOn = active === "all" || sec.dataset.cat === active;
+      if (sec.dataset.cat === "featured") catOn = active === "all";
       var secShown = 0;
       sec.querySelectorAll(".group").forEach(function (grp) {
         var n = 0;
