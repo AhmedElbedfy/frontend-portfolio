@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>50 Projects Challenge</title>
+  <meta name="description" content="Small HTML, CSS and JavaScript projects built one by one to sharpen front-end fundamentals.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <style>
+    :root { --bg:#0f172a; --card:#1e293b; --text:#e2e8f0; --muted:#94a3b8; --accent:#f59e0b; }
+    @media (prefers-color-scheme: light) { :root { --bg:#f8fafc; --card:#ffffff; --text:#0f172a; --muted:#475569; } }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); min-height:100vh; }
+    header { text-align:center; padding:3.5rem 1rem 2rem; }
+    header .logo { font-size:3rem; }
+    h1 { font-size:clamp(1.8rem,4vw,2.6rem); margin:.5rem 0; }
+    header p { color:var(--muted); max-width:640px; margin:0 auto; line-height:1.6; }
+    main { max-width:1100px; margin:0 auto; padding:1rem 1.25rem 3rem; display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:1rem; }
+    .card { display:flex; flex-direction:column; gap:.35rem; background:var(--card); border:1px solid color-mix(in srgb,var(--muted) 25%,transparent); border-radius:14px; padding:1.1rem 1.2rem; color:inherit; text-decoration:none; transition:transform .15s,border-color .15s; }
+    .card:hover, .card:focus-visible { transform:translateY(-3px); border-color:var(--accent); outline:none; }
+    .num { font-weight:700; color:var(--accent); font-size:.85rem; letter-spacing:.05em; }
+    .name { font-weight:600; font-size:1.05rem; text-transform:capitalize; }
+    .desc { color:var(--muted); font-size:.9rem; line-height:1.4; }
+    footer { text-align:center; color:var(--muted); padding:2rem 1rem; font-size:.9rem; }
+    footer a { color:var(--accent); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">🧩</div>
+    <h1>50 Projects Challenge</h1>
+    <p>Small HTML, CSS and JavaScript projects built one by one to sharpen front-end fundamentals.</p>
+  </header>
+  <main>
+      <a class="card" href="animated%20navigation/">
+        <span class="num">01</span>
+        <span class="name">animated navigation</span>
+        <span class="desc">Navigation bar that expands and collapses with animation</span>
+      </a>
+      <a class="card" href="background%20slider/">
+        <span class="num">02</span>
+        <span class="name">background slider</span>
+        <span class="desc">Full-screen image slider with a blurred background</span>
+      </a>
+      <a class="card" href="blurry%20loading/">
+        <span class="num">03</span>
+        <span class="name">blurry loading</span>
+        <span class="desc">Background that sharpens as a loading counter climbs</span>
+      </a>
+      <a class="card" href="dad%20jokes/">
+        <span class="num">04</span>
+        <span class="name">dad jokes</span>
+        <span class="desc">Random dad jokes fetched from an API</span>
+      </a>
+      <a class="card" href="drink%20water/">
+        <span class="num">05</span>
+        <span class="name">drink water</span>
+        <span class="desc">Daily water-intake tracker with filling cups</span>
+      </a>
+      <a class="card" href="event%20keycodes/">
+        <span class="num">06</span>
+        <span class="name">event keycodes</span>
+        <span class="desc">Shows key, keyCode and code for any key you press</span>
+      </a>
+      <a class="card" href="expanding%20cards/">
+        <span class="num">07</span>
+        <span class="name">expanding cards</span>
+        <span class="desc">Image panels that expand when clicked</span>
+      </a>
+      <a class="card" href="faq%20boxes/">
+        <span class="num">08</span>
+        <span class="name">faq boxes</span>
+        <span class="desc">Collapsible FAQ accordion</span>
+      </a>
+      <a class="card" href="form%20wave%20animation/">
+        <span class="num">09</span>
+        <span class="name">form wave animation</span>
+        <span class="desc">Login form with wave-animated labels</span>
+      </a>
+      <a class="card" href="hidden%20search/">
+        <span class="num">10</span>
+        <span class="name">hidden search</span>
+        <span class="desc">Search box that slides open from an icon</span>
+      </a>
+      <a class="card" href="increment%20container/">
+        <span class="num">11</span>
+        <span class="name">increment container</span>
+        <span class="desc">Animated counters for social stats</span>
+      </a>
+      <a class="card" href="movie%20app/">
+        <span class="num">12</span>
+        <span class="name">movie app</span>
+        <span class="desc">Movie search and browse using the TMDB API</span>
+      </a>
+      <a class="card" href="progress%20steps/">
+        <span class="num">13</span>
+        <span class="name">progress steps</span>
+        <span class="desc">Step indicator with next and previous buttons</span>
+      </a>
+      <a class="card" href="random%20choice%20picker/">
+        <span class="num">14</span>
+        <span class="name">random choice picker</span>
+        <span class="desc">Type choices and let it pick one at random</span>
+      </a>
+      <a class="card" href="rotating%20navigation/">
+        <span class="num">15</span>
+        <span class="name">rotating navigation</span>
+        <span class="desc">Page that rotates to reveal a side menu</span>
+      </a>
+      <a class="card" href="scroll%20animation/">
+        <span class="num">16</span>
+        <span class="name">scroll animation</span>
+        <span class="desc">Content boxes that slide in as you scroll</span>
+      </a>
+      <a class="card" href="sound%20board/">
+        <span class="num">17</span>
+        <span class="name">sound board</span>
+        <span class="desc">Buttons that play short sound clips</span>
+      </a>
+      <a class="card" href="split%20landing%20page/">
+        <span class="num">18</span>
+        <span class="name">split landing page</span>
+        <span class="desc">Two-sided landing page that expands on hover</span>
+      </a>
+      <a class="card" href="theme%20clock/">
+        <span class="num">19</span>
+        <span class="name">theme clock</span>
+        <span class="desc">Analog and digital clock with light and dark themes</span>
+      </a>
+  </main>
+  <footer>
+    <a href="https://github.com/AhmedElbedfy/50-projects-challenge">Source on GitHub</a> · Ahmed Khaled
+  </footer>
+</body>
+</html>
