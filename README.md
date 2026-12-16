@@ -14,17 +14,17 @@ frontend-portfolio/
 ├── index.html                     # Showcase page (GitHub Pages home)
 ├── assets/                        # Showcase styles, script, favicon
 ├── tools/                         # projects.json + build.py (regenerates this README and the showcase data)
-├── courses/                     # Courses
-│   ├── route-frontend-diploma/  # Route Front-End Diploma (9)
-│   └── udacity-nanodegree/      # Udacity Front-End Nanodegree (2)
-├── challenges/                  # Challenges
-│   ├── frontend-mentor/         # Frontend Mentor (4)
-│   └── 50-projects/             # 50 Projects Challenge (19)
-├── templates/                   # Templates
+├── courses/                       # Courses
+│   ├── route-frontend-diploma/    # Route Front-End Diploma (9)
+│   └── udacity-nanodegree/        # Udacity Front-End Nanodegree (2)
+├── challenges/                    # Challenges
+│   ├── frontend-mentor/           # Frontend Mentor (4)
+│   └── 50-projects/               # 50 Projects Challenge (19)
+├── templates/                     # Templates
 │   └── bondi-landing-page/, bootstrap-ninja/ … (2 projects)
-├── mini-projects/               # Mini Projects
+├── mini-projects/                 # Mini Projects
 │   └── simon-game/, drum-kit/, brick-paper-scissors/ … (10 projects)
-└── react-apps/                  # React Apps
+└── react-apps/                    # React Apps
     └── e-commerce-v1/, note-keeper/, portfolio-v1/ … (4 projects)
 ```
 
