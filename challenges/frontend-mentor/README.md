@@ -2,7 +2,7 @@
 
 My solutions to [Frontend Mentor](https://www.frontendmentor.io/) challenges: real-world designs rebuilt pixel by pixel with HTML, CSS and JavaScript.
 
-**🌐 Live site:** https://ahmedelbedfy.github.io/Frontend-Mentor/
+**🌐 Live site:** https://ahmedelbedfy.github.io/frontend-portfolio/#frontend-mentor
 
 ---
 
@@ -10,10 +10,10 @@ My solutions to [Frontend Mentor](https://www.frontendmentor.io/) challenges: re
 
 | # | Challenge | Skills practiced | Live demo | Code |
 |:-:|---|---|---|---|
-| 01 | Stats preview card component | Responsive layout, image overlays | [Open](https://ahmedelbedfy.github.io/Frontend-Mentor/stats-preview-card-component-main/) | [folder](https://github.com/AhmedElbedfy/Frontend-Mentor/tree/main/stats-preview-card-component-main) |
-| 02 | Tip calculator app | Form inputs, JavaScript calculations, validation | [Open](https://ahmedelbedfy.github.io/Frontend-Mentor/tip-calculator-app-main/) | [folder](https://github.com/AhmedElbedfy/Frontend-Mentor/tree/main/tip-calculator-app-main) |
-| 03 | Profile card component | Positioning, background patterns | [Open](https://ahmedelbedfy.github.io/Frontend-Mentor/profile-card-component-main/) | [folder](https://github.com/AhmedElbedfy/Frontend-Mentor/tree/main/profile-card-component-main) |
-| 04 | News homepage | CSS Grid, mobile menu with JavaScript | [Open](https://ahmedelbedfy.github.io/Frontend-Mentor/news-homepage-main/) | [folder](https://github.com/AhmedElbedfy/Frontend-Mentor/tree/main/news-homepage-main) |
+| 01 | Stats preview card component | Responsive layout, image overlays | [Open](https://ahmedelbedfy.github.io/frontend-portfolio/challenges/frontend-mentor/stats-preview-card-component/) | [folder](https://github.com/AhmedElbedfy/frontend-portfolio/tree/main/challenges/frontend-mentor/stats-preview-card-component) |
+| 02 | Tip calculator app | Form inputs, JavaScript calculations, validation | [Open](https://ahmedelbedfy.github.io/frontend-portfolio/challenges/frontend-mentor/tip-calculator-app/) | [folder](https://github.com/AhmedElbedfy/frontend-portfolio/tree/main/challenges/frontend-mentor/tip-calculator-app) |
+| 03 | Profile card component | Positioning, background patterns | [Open](https://ahmedelbedfy.github.io/frontend-portfolio/challenges/frontend-mentor/profile-card-component/) | [folder](https://github.com/AhmedElbedfy/frontend-portfolio/tree/main/challenges/frontend-mentor/profile-card-component) |
+| 04 | News homepage | CSS Grid, mobile menu with JavaScript | [Open](https://ahmedelbedfy.github.io/frontend-portfolio/challenges/frontend-mentor/news-homepage/) | [folder](https://github.com/AhmedElbedfy/frontend-portfolio/tree/main/challenges/frontend-mentor/news-homepage) |
 
 ## 🛠️ Built with
 
@@ -38,8 +38,8 @@ Each challenge folder is self-contained:
 ## 💻 Run locally
 
 ```bash
-git clone https://github.com/AhmedElbedfy/Frontend-Mentor.git
-cd Frontend-Mentor
+git clone https://github.com/AhmedElbedfy/frontend-portfolio.git
+cd frontend-portfolio/challenges/frontend-mentor
 python3 -m http.server 8000
 # open http://localhost:8000/<challenge-folder>/
 ```

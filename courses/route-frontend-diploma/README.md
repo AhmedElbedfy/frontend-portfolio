@@ -2,7 +2,7 @@
 
 <p align="center">
   My assignments from the <strong>Route Academy front-end diploma</strong>: HTML, CSS, Bootstrap and JavaScript.<br><br>
-  <a href="https://ahmedelbedfy.github.io/Route-Frontend-Diploma/"><strong>🌐 Browse all assignments live →</strong></a>
+  <a href="https://ahmedelbedfy.github.io/frontend-portfolio/courses/route-frontend-diploma/"><strong>🌐 Browse all assignments live →</strong></a>
 </p>
 
 ---
@@ -11,15 +11,15 @@
 
 | # | Project | Topic | Live demo | Code |
 |:-:|---|---|---|---|
-| 01 | Misr Travels | Travel agency landing page | [Open](https://ahmedelbedfy.github.io/Route-Frontend-Diploma/1st-assignment/) | [`1st-assignment`](1st-assignment) |
-| 02 | Registration Form | HTML form elements | [Open](https://ahmedelbedfy.github.io/Route-Frontend-Diploma/2nd-assignment/) | [`2nd-assignment`](2nd-assignment) |
-| 03 | Engage Bakery | Family bakery landing page | [Open](https://ahmedelbedfy.github.io/Route-Frontend-Diploma/3rd-assignment/) | [`3rd-assignment`](3rd-assignment) |
-| 04 | Fokir | Portfolio landing page | [Open](https://ahmedelbedfy.github.io/Route-Frontend-Diploma/4th-assignment/) | [`4th-assignment`](4th-assignment) |
-| 05 | Mealify | Food delivery landing page | [Open](https://ahmedelbedfy.github.io/Route-Frontend-Diploma/5th-assignment/) | [`5th-assignment`](5th-assignment) |
-| 06 | Grid Masterclass | CSS Grid layout practice | [Open](https://ahmedelbedfy.github.io/Route-Frontend-Diploma/6th-assignment/) | [`6th-assignment`](6th-assignment) |
-| 07 | DevFolio | Portfolio template with Bootstrap | [Open](https://ahmedelbedfy.github.io/Route-Frontend-Diploma/7th-assignment/) | [`7th-assignment`](7th-assignment) |
-| 08 | First JS Assignment | JavaScript basics | [Open](https://ahmedelbedfy.github.io/Route-Frontend-Diploma/8th-assignment/) | [`8th-assignment`](8th-assignment) |
-| 09 | Quote App | Random quote generator | [Open](https://ahmedelbedfy.github.io/Route-Frontend-Diploma/9th-assignment/) | [`9th-assignment`](9th-assignment) |
+| 01 | Misr Travels | Travel agency landing page | [Open](https://ahmedelbedfy.github.io/frontend-portfolio/courses/route-frontend-diploma/01-misr-travels/) | [`01-misr-travels`](01-misr-travels) |
+| 02 | Registration Form | HTML form elements | [Open](https://ahmedelbedfy.github.io/frontend-portfolio/courses/route-frontend-diploma/02-registration-form/) | [`02-registration-form`](02-registration-form) |
+| 03 | Engage Bakery | Family bakery landing page | [Open](https://ahmedelbedfy.github.io/frontend-portfolio/courses/route-frontend-diploma/03-engage-bakery/) | [`03-engage-bakery`](03-engage-bakery) |
+| 04 | Fokir | Portfolio landing page | [Open](https://ahmedelbedfy.github.io/frontend-portfolio/courses/route-frontend-diploma/04-fokir/) | [`04-fokir`](04-fokir) |
+| 05 | Mealify | Food delivery landing page | [Open](https://ahmedelbedfy.github.io/frontend-portfolio/courses/route-frontend-diploma/05-mealify/) | [`05-mealify`](05-mealify) |
+| 06 | Grid Masterclass | CSS Grid layout practice | [Open](https://ahmedelbedfy.github.io/frontend-portfolio/courses/route-frontend-diploma/06-grid-masterclass/) | [`06-grid-masterclass`](06-grid-masterclass) |
+| 07 | DevFolio | Portfolio template with Bootstrap | [Open](https://ahmedelbedfy.github.io/frontend-portfolio/courses/route-frontend-diploma/07-devfolio/) | [`07-devfolio`](07-devfolio) |
+| 08 | First JS Assignment | JavaScript basics | [Open](https://ahmedelbedfy.github.io/frontend-portfolio/courses/route-frontend-diploma/08-js-basics/) | [`08-js-basics`](08-js-basics) |
+| 09 | Quote App | Random quote generator | [Open](https://ahmedelbedfy.github.io/frontend-portfolio/courses/route-frontend-diploma/09-quote-app/) | [`09-quote-app`](09-quote-app) |
 
 ## 🛠️ Built with
 
@@ -30,10 +30,10 @@
 ## 🗂️ Structure
 
 ```text
-Route-Frontend-Diploma/
+route-frontend-diploma/
 ├── index.html          # Gallery page linking every assignment (GitHub Pages home)
 ├── favicon.svg
-├── 1st-assignment/ … 9th-assignment/
+├── 01-misr-travels/ … 09-quote-app/
 │   ├── index.html
 │   ├── css/            # where used
 │   ├── js/             # where used
@@ -43,8 +43,8 @@ Route-Frontend-Diploma/
 ## 💻 Run locally
 
 ```bash
-git clone https://github.com/AhmedElbedfy/Route-Frontend-Diploma.git
-cd Route-Frontend-Diploma
+git clone https://github.com/AhmedElbedfy/frontend-portfolio.git
+cd frontend-portfolio/courses/route-frontend-diploma
 python3 -m http.server 8000
 # open http://localhost:8000
 ```
