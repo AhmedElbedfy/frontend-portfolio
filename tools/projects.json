@@ -139,6 +139,18 @@
                 "API"
               ],
               "live": false
+            },
+            {
+              "title": "Sentiment Analyzer",
+              "path": "sentiment-analyzer",
+              "desc": "Express + MeaningCloud NLP app that rates a news article (needs Node and an API key)",
+              "tags": [
+                "Node",
+                "Express",
+                "Webpack",
+                "API"
+              ],
+              "live": false
             }
           ]
         }
@@ -546,6 +558,28 @@
               "desc": "Travel landing site with video hero",
               "tags": [
                 "React",
+                "Router"
+              ],
+              "livePath": "live"
+            },
+            {
+              "title": "MyReads",
+              "path": "myreads",
+              "desc": "Bookshelf app to sort books into shelves and search for more",
+              "tags": [
+                "React",
+                "Router",
+                "API"
+              ],
+              "livePath": "live"
+            },
+            {
+              "title": "Would You Rather",
+              "path": "would-you-rather",
+              "desc": "Polling game with login, new questions and a leaderboard",
+              "tags": [
+                "React",
+                "Redux",
                 "Router"
               ],
               "livePath": "live"

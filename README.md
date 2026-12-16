@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/img/favicon.svg" width="88" alt="Frontend Portfolio logo"></p>
 <h1 align="center">Frontend Portfolio</h1>
 <p align="center">
-  Every front-end project I built while learning, in one place: <strong>50 projects</strong>, <strong>49 live demos</strong>, grouped by where they came from.<br><br>
+  Every front-end project I built while learning, in one place: <strong>53 projects</strong>, <strong>51 live demos</strong>, grouped by where they came from.<br><br>
   <a href="https://ahmedelbedfy.github.io/frontend-portfolio/"><strong>🌐 Open the showcase →</strong></a>
 </p>
 
@@ -28,7 +28,7 @@ frontend-portfolio/
 ├── tools/                         # projects.json + build.py (regenerates this README and the showcase data)
 ├── courses/                       # Courses
 │   ├── route-frontend-diploma/    # Route Front-End Diploma (9)
-│   └── udacity-nanodegree/        # Udacity Front-End Nanodegree (2)
+│   └── udacity-nanodegree/        # Udacity Front-End Nanodegree (3)
 ├── challenges/                    # Challenges
 │   ├── frontend-mentor/           # Frontend Mentor (4)
 │   └── 50-projects/               # 50 Projects Challenge (19)
@@ -37,7 +37,7 @@ frontend-portfolio/
 ├── mini-projects/                 # Mini Projects
 │   └── simon-game/, drum-kit/, brick-paper-scissors/ … (10 projects)
 └── react-apps/                    # React Apps
-    └── e-commerce-v1/, note-keeper/, portfolio-v1/ … (4 projects)
+    └── e-commerce-v1/, note-keeper/, portfolio-v1/ … (6 projects)
 ```
 
 ## 🎓 Courses
@@ -64,6 +64,7 @@ Assignments and projects from structured front-end programs.
 |:-:|---|---|---|---|
 | 01 | **Landing Page** | Dynamic navigation built from page sections with DOM scripting | [https://ahmedelbedfy.github.io/frontend-portfolio/courses/udacity-nanodegree/landing-page/](https://ahmedelbedfy.github.io/frontend-portfolio/courses/udacity-nanodegree/landing-page/) | [`courses/udacity-nanodegree/landing-page`](courses/udacity-nanodegree/landing-page) |
 | 02 | **Weather Journal** | Express server + OpenWeatherMap API app (needs Node to run) | code only | [`courses/udacity-nanodegree/weather-journal-api`](courses/udacity-nanodegree/weather-journal-api) |
+| 03 | **Sentiment Analyzer** | Express + MeaningCloud NLP app that rates a news article (needs Node and an API key) | code only | [`courses/udacity-nanodegree/sentiment-analyzer`](courses/udacity-nanodegree/sentiment-analyzer) |
 
 ## 🏆 Challenges
 
@@ -144,6 +145,8 @@ Create React App projects, built so they run in the browser.
 | 02 | **Note Keeper** | Notes app to add and delete notes | [https://ahmedelbedfy.github.io/frontend-portfolio/react-apps/note-keeper/live/](https://ahmedelbedfy.github.io/frontend-portfolio/react-apps/note-keeper/live/) | [`react-apps/note-keeper`](react-apps/note-keeper) |
 | 03 | **Portfolio v1** | First React portfolio site | [https://ahmedelbedfy.github.io/frontend-portfolio/react-apps/portfolio-v1/live/](https://ahmedelbedfy.github.io/frontend-portfolio/react-apps/portfolio-v1/live/) | [`react-apps/portfolio-v1`](react-apps/portfolio-v1) |
 | 04 | **TRVL** | Travel landing site with video hero | [https://ahmedelbedfy.github.io/frontend-portfolio/react-apps/trvl/live/](https://ahmedelbedfy.github.io/frontend-portfolio/react-apps/trvl/live/) | [`react-apps/trvl`](react-apps/trvl) |
+| 05 | **MyReads** | Bookshelf app to sort books into shelves and search for more | [https://ahmedelbedfy.github.io/frontend-portfolio/react-apps/myreads/live/](https://ahmedelbedfy.github.io/frontend-portfolio/react-apps/myreads/live/) | [`react-apps/myreads`](react-apps/myreads) |
+| 06 | **Would You Rather** | Polling game with login, new questions and a leaderboard | [https://ahmedelbedfy.github.io/frontend-portfolio/react-apps/would-you-rather/live/](https://ahmedelbedfy.github.io/frontend-portfolio/react-apps/would-you-rather/live/) | [`react-apps/would-you-rather`](react-apps/would-you-rather) |
 
 ## 🛠️ Built with
 
@@ -171,8 +174,8 @@ React apps: `cd react-apps/<app> && npm install && npm start`.
 
 ## 🧬 History
 
-This repo merges six earlier repos with `git subtree`, so each project keeps its full commit history:
-`Route-Frontend-Diploma`, `while-learning-projects`, `Frontend-Mentor`, `Bondi-landing-page-template`, `Rand-Route-temp` and `50-projects-challenge`.
+This repo merges nine earlier repos with `git subtree`, so each project keeps its full commit history:
+`Route-Frontend-Diploma`, `while-learning-projects`, `Frontend-Mentor`, `Bondi-landing-page-template`, `Rand-Route-temp`, `50-projects-challenge`, `MyReads`, `would-you-rather` and `Sentiment-Analyzer`.
 
 ## 👤 Author
 
