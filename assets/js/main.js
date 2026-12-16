@@ -47,8 +47,9 @@
       if (!e.isIntersecting) return;
       var box = e.target;
       io.unobserve(box);
-      // sandbox without allow-modals: previews can run scripts but cannot open alert/prompt dialogs
-      var f = el("iframe", { src: box.dataset.src, title: box.dataset.title + " preview", loading: "lazy", tabindex: "-1", "aria-hidden": "true", scrolling: "no", sandbox: "allow-scripts allow-same-origin" });
+      // sandbox without allow-modals: previews can run scripts but cannot open alert/prompt dialogs.
+      // inert: a preview that calls focus() on load (e.g. Random Choice Picker) can't pull the page's scroll to itself.
+      var f = el("iframe", { src: box.dataset.src, title: box.dataset.title + " preview", loading: "lazy", tabindex: "-1", "aria-hidden": "true", scrolling: "no", sandbox: "allow-scripts allow-same-origin", inert: "" });
       box.appendChild(f);
       fit(box);
     });
@@ -64,7 +65,7 @@
     var preview;
     if (p.live) {
       preview = el("a", { class: "preview", href: p.url, target: "_blank", rel: "noopener", "aria-label": "Open " + p.title, "data-src": p.url, "data-title": p.title });
-      if (io) io.observe(preview); else preview.appendChild(el("iframe", { src: p.url, tabindex: "-1", "aria-hidden": "true", sandbox: "allow-scripts allow-same-origin" }));
+      if (io) io.observe(preview); else preview.appendChild(el("iframe", { src: p.url, tabindex: "-1", "aria-hidden": "true", sandbox: "allow-scripts allow-same-origin", inert: "" }));
     } else {
       preview = el("a", { class: "preview", href: p.code, target: "_blank", rel: "noopener", "aria-label": "View code for " + p.title }, [
         el("div", { class: "ph", html: "" }, [document.createTextNode(p.title), el("small", { text: "Source code · needs a build step" })])
