@@ -1,0 +1,134 @@
+(function () {
+  "use strict";
+  var data = window.PORTFOLIO;
+  var content = document.getElementById("content");
+  var chips = document.getElementById("chips");
+  var nav = document.getElementById("topnav");
+  var search = document.getElementById("search");
+  var empty = document.getElementById("empty");
+  var active = "all";
+
+  function el(tag, attrs, children) {
+    var n = document.createElement(tag);
+    if (attrs) Object.keys(attrs).forEach(function (k) {
+      if (k === "text") n.textContent = attrs[k];
+      else if (k === "html") n.innerHTML = attrs[k];
+      else n.setAttribute(k, attrs[k]);
+    });
+    (children || []).forEach(function (c) { if (c) n.appendChild(c); });
+    return n;
+  }
+
+  // Stats
+  var s = data.stats;
+  document.getElementById("stats").append(
+    stat(s.projects, "projects"), stat(s.live, "live demos"), stat(s.categories, "categories")
+  );
+  function stat(n, label) { return el("div", { class: "stat" }, [el("b", { text: String(n) }), el("span", { text: label })]); }
+
+  // Chips + nav
+  chips.appendChild(chip("all", "All", s.projects));
+  data.categories.forEach(function (c) {
+    var count = c.groups.reduce(function (a, g) { return a + g.projects.length; }, 0);
+    chips.appendChild(chip(c.id, c.icon + " " + c.title, count));
+    nav.appendChild(el("a", { href: "#" + c.id, text: c.title }));
+  });
+  function chip(id, label, count) {
+    var b = el("button", { class: "chip", type: "button", role: "tab", "data-id": id, "aria-selected": id === "all" ? "true" : "false" });
+    b.textContent = label;
+    b.appendChild(el("small", { text: count }));
+    b.addEventListener("click", function () { active = id; render(); });
+    return b;
+  }
+
+  // Lazy-load live previews when a card scrolls near the viewport
+  var io = "IntersectionObserver" in window ? new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      var box = e.target;
+      io.unobserve(box);
+      var f = el("iframe", { src: box.dataset.src, title: box.dataset.title + " preview", loading: "lazy", tabindex: "-1", "aria-hidden": "true", scrolling: "no" });
+      box.appendChild(f);
+      fit(box);
+    });
+  }, { rootMargin: "300px" }) : null;
+
+  function fit(box) {
+    var f = box.querySelector("iframe");
+    if (f) f.style.transform = "scale(" + box.clientWidth / 1280 + ")";
+  }
+  window.addEventListener("resize", function () { document.querySelectorAll(".preview").forEach(fit); });
+
+  function card(p, groupTitle) {
+    var preview;
+    if (p.live) {
+      preview = el("a", { class: "preview", href: p.url, target: "_blank", rel: "noopener", "aria-label": "Open " + p.title, "data-src": p.url, "data-title": p.title });
+      if (io) io.observe(preview); else preview.appendChild(el("iframe", { src: p.url, tabindex: "-1", "aria-hidden": "true" }));
+    } else {
+      preview = el("a", { class: "preview", href: p.code, target: "_blank", rel: "noopener", "aria-label": "View code for " + p.title }, [
+        el("div", { class: "ph", html: "" }, [document.createTextNode(p.title), el("small", { text: "Source code · needs a build step" })])
+      ]);
+    }
+    preview.appendChild(el("span", { class: "badge", text: p.live ? "Live" : "Code" }));
+
+    var tags = el("div", { class: "tags" }, p.tags.map(function (t) { return el("span", { class: "tag", text: t }); }));
+    var actions = el("div", { class: "actions" }, [
+      p.live ? el("a", { class: "live", href: p.url, target: "_blank", rel: "noopener", text: "Live demo" }) : null,
+      el("a", { href: p.code, target: "_blank", rel: "noopener", text: "Code" })
+    ]);
+    var c = el("article", { class: "card" }, [preview, el("div", { class: "body" }, [el("h4", { text: p.title }), el("p", { text: p.desc }), tags]), actions]);
+    c.dataset.search = (p.title + " " + p.desc + " " + p.tags.join(" ") + " " + groupTitle).toLowerCase();
+    return c;
+  }
+
+  // Build all sections once
+  data.categories.forEach(function (c) {
+    var count = c.groups.reduce(function (a, g) { return a + g.projects.length; }, 0);
+    var sec = el("section", { class: "category", id: c.id, "data-cat": c.id }, [
+      el("header", null, [el("h2", { text: c.icon + " " + c.title }), el("span", { class: "count", text: count + " projects" })]),
+      el("p", { text: c.blurb })
+    ]);
+    c.groups.forEach(function (g) {
+      var head = el("div", { class: "group-head" }, [el("h3", { text: g.title }), el("p", { text: g.blurb })]);
+      if (g.galleryUrl) head.appendChild(el("a", { href: g.galleryUrl, target: "_blank", rel: "noopener", text: "Open gallery →" }));
+      var grid = el("div", { class: "grid" }, g.projects.map(function (p) { return card(p, g.title); }));
+      var grp = el("div", { class: "group", id: g.id }, [head, grid]);
+      if (c.groups.length === 1 && g.title === c.title) head.remove();
+      sec.appendChild(grp);
+    });
+    content.appendChild(sec);
+  });
+
+  function render() {
+    var q = search.value.trim().toLowerCase();
+    var shown = 0;
+    chips.querySelectorAll(".chip").forEach(function (b) { b.setAttribute("aria-selected", b.dataset.id === active ? "true" : "false"); });
+    document.querySelectorAll(".category").forEach(function (sec) {
+      var catOn = active === "all" || sec.dataset.cat === active;
+      var secShown = 0;
+      sec.querySelectorAll(".group").forEach(function (grp) {
+        var n = 0;
+        grp.querySelectorAll(".card").forEach(function (cd) {
+          var on = catOn && (!q || cd.dataset.search.indexOf(q) !== -1);
+          cd.hidden = !on;
+          if (on) n++;
+        });
+        grp.hidden = n === 0;
+        secShown += n;
+      });
+      sec.hidden = secShown === 0;
+      shown += secShown;
+    });
+    empty.hidden = shown !== 0;
+    document.querySelectorAll(".preview").forEach(fit);
+  }
+  search.addEventListener("input", render);
+
+  // Theme toggle
+  document.getElementById("themeToggle").addEventListener("click", function () {
+    var root = document.documentElement;
+    var next = root.getAttribute("data-theme") === "light" ? "dark" : "light";
+    root.setAttribute("data-theme", next);
+    localStorage.setItem("fp-theme", next);
+  });
+})();
