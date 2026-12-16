@@ -1,11 +1,14 @@
-# Learning Projects
+# 📚 Learning Projects
 
-this is my journey of joy and learning. :)
-A collection of projects that I have done or am doing during my continuous learning
+A collection of projects I built while learning front-end development: vanilla JavaScript games, React apps, Udacity course work and Bootstrap templates.
 
-Also I would love if you check my latest solutions and work on Frontend Mentor Challenges you will find it [here](https://ahmedelbedfy.github.io/Frontend-Mentor/)
+**🌐 Live site:** https://ahmedelbedfy.github.io/while-learning-projects/
 
-<br>
+For my newer challenge solutions, see [Frontend Mentor Challenges](https://ahmedelbedfy.github.io/Frontend-Mentor/).
+
+---
+
+## 📋 Projects
 
 |  #  | Casual Projects                                                                                                         | Live Demo                                                                                         |
 | :-: | ----------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
@@ -42,8 +45,39 @@ Also I would love if you check my latest solutions and work on Frontend Mentor C
 | 01  | [Bondi landing page](https://github.com/AhmedElbedfy/while-learning-projects/tree/main/bootstrap/Bondi-landing-page-template)    | [Live Demo](https://ahmedelbedfy.github.io/while-learning-projects/bootstrap/Bondi-landing-page-template/) |
 | 02  | [bootstrap ninja tutorial](https://github.com/AhmedElbedfy/while-learning-projects/tree/main/bootstrap/bootstrap-ninja-tutorial) | [Live Demo](https://ahmedelbedfy.github.io/while-learning-projects/bootstrap/bootstrap-ninja-tutorial/)    |
 
-## Author
+> React projects need a build step (`npm install` then `npm run build`) before they can be served, so they have no live demo yet.
 
-- Frontend Mentor - [@ahmedelbedfy](https://www.frontendmentor.io/profile/ahmedelbedfy)
-- Twitter - [@ahmedelbedfy](https://www.twitter.com/ahmedelbedfy)
-- LinkedIn - [@ahmedelbedfy](https://www.linkedin.com/in/ahmedelbedfy/)
+## 🗂️ Structure
+
+```text
+while-learning-projects/
+├── casual/      # Vanilla HTML/CSS/JS projects and games
+├── react/       # Create React App projects
+├── udacity/     # Udacity Front-End Nanodegree projects
+└── bootstrap/   # Bootstrap templates
+```
+
+## 💻 Run locally
+
+Static projects:
+
+```bash
+git clone https://github.com/AhmedElbedfy/while-learning-projects.git
+cd while-learning-projects
+python3 -m http.server 8000
+# open http://localhost:8000/casual/simon-game/
+```
+
+React projects:
+
+```bash
+cd react/<project>
+npm install
+npm start
+```
+
+## 👤 Author
+
+- Frontend Mentor: [@ahmedelbedfy](https://www.frontendmentor.io/profile/ahmedelbedfy)
+- LinkedIn: [@ahmedelbedfy](https://www.linkedin.com/in/ahmedelbedfy/)
+- Twitter: [@ahmedelbedfy](https://www.twitter.com/ahmedelbedfy)
