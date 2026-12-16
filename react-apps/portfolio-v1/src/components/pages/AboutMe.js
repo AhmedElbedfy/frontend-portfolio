@@ -199,16 +199,11 @@ function AboutMe() {
 
                     <div ref={infoContact} className="about-me--contact-me">
                         <h2 className="about-me--contact-me-head end sub-title">Contact Me</h2>
-                        <p ref={element => (infoContactItems.current[0] = element)} >Sphinx St - Mashal</p>
+                        <p ref={element => (infoContactItems.current[0] = element)}>Giza/Egypt</p>
                         <br />
-                        <p ref={element => (infoContactItems.current[1] = element)}>Giza/Egypt</p>
+                        <p ref={element => (infoContactItems.current[1] = element)}><a href="https://www.linkedin.com/in/ahmedelbedfy/" rel='noopener noreferrer' target="_blank">LinkedIn: ahmedelbedfy</a></p>
                         <br />
-
-                        <p ref={element => (infoContactItems.current[2] = element)}>Post/Zip Code 12557</p>
-                        <br />
-                        <p ref={element => (infoContactItems.current[3] = element)}>01159593645</p>
-                        <br />
-                        <p ref={element => (infoContactItems.current[4] = element)}>ahmed.khaled.hussain@gmail.com</p>
+                        <p ref={element => (infoContactItems.current[2] = element)}><a href="https://github.com/AhmedElbedfy" rel='noopener noreferrer' target="_blank">GitHub: AhmedElbedfy</a></p>
                     </div>
                     <div>
                     </div>

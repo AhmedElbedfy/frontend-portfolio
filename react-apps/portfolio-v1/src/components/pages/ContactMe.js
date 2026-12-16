@@ -39,16 +39,14 @@ function ContactMe() {
                     <h1 className="contact-me--head" ref={element => (contactInfo.current[0] = element)}>Keep in Touch</h1>
                     <br />
                     <div>
-                        <p ref={element => (contactInfo.current[1] = element)}>Sphinx St - Mashal</p>
-                        <p ref={element => (contactInfo.current[2] = element)}>Giza/Egypt</p>
-                        <p ref={element => (contactInfo.current[3] = element)}>Post/Zip Code 12557</p>
+                        <p ref={element => (contactInfo.current[1] = element)}>Giza/Egypt</p>
                         <br />
-                        <a title="Send Message" href="https://api.whatsapp.com/send/?phone=201159593645&text&app_absent=0" rel='noopener noreferrer' target="_blank">
-                            <p ref={element => (contactLinks.current[0] = element)}>Whats App Message: 01159593645</p>
+                        <a title="LinkedIn" href="https://www.linkedin.com/in/ahmedelbedfy/" rel='noopener noreferrer' target="_blank">
+                            <p ref={element => (contactLinks.current[0] = element)}>LinkedIn: ahmedelbedfy</p>
                         </a>
                         <br />
-                        <a href="mailto:ahmed.khaled.hussain@gmail.com" rel='noopener noreferrer' target="_blank">
-                            <p title="Email Ahmed" ref={element => (contactLinks.current[1] = element)}> Mail To: ahmed.khaled.hussain@gmail.com</p>
+                        <a title="GitHub" href="https://github.com/AhmedElbedfy" rel='noopener noreferrer' target="_blank">
+                            <p ref={element => (contactLinks.current[1] = element)}>GitHub: AhmedElbedfy</p>
                         </a>
                     </div>
                 </div>
