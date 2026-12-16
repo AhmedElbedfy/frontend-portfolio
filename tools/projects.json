@@ -1,97 +1,558 @@
 {
+  "featured": [
+    {
+      "path": "react-apps/trvl",
+      "pitch": "React travel site with a full-screen video hero, routed pages and a responsive nav."
+    },
+    {
+      "path": "react-apps/portfolio-v1",
+      "pitch": "My first React portfolio: routed pages, scroll animations and project cards."
+    },
+    {
+      "path": "templates/bondi-landing-page",
+      "pitch": "A full multi-section agency design rebuilt pixel by pixel with Bootstrap 5."
+    },
+    {
+      "path": "challenges/frontend-mentor/news-homepage",
+      "pitch": "Frontend Mentor news layout in CSS Grid, with a sliding mobile menu."
+    },
+    {
+      "path": "challenges/frontend-mentor/tip-calculator-app",
+      "pitch": "Bill splitter that updates as you type, with input checks and a reset."
+    }
+  ],
   "categories": [
-    {"id": "courses", "title": "Courses", "icon": "🎓", "blurb": "Assignments and projects from structured front-end programs.",
-     "groups": [
-      {"id": "route-frontend-diploma", "title": "Route Front-End Diploma", "path": "courses/route-frontend-diploma", "gallery": true,
-       "blurb": "Route Academy diploma assignments: HTML, CSS, Bootstrap and JavaScript.",
-       "projects": [
-        {"title": "Misr Travels", "path": "01-misr-travels", "desc": "Travel agency landing page", "tags": ["HTML", "CSS"]},
-        {"title": "Registration Form", "path": "02-registration-form", "desc": "HTML form elements", "tags": ["HTML"]},
-        {"title": "Engage Bakery", "path": "03-engage-bakery", "desc": "Family bakery landing page", "tags": ["HTML", "CSS"]},
-        {"title": "Fokir", "path": "04-fokir", "desc": "Portfolio landing page", "tags": ["HTML", "CSS"]},
-        {"title": "Mealify", "path": "05-mealify", "desc": "Food delivery landing page", "tags": ["HTML", "CSS", "JS"]},
-        {"title": "Grid Masterclass", "path": "06-grid-masterclass", "desc": "CSS Grid layout practice", "tags": ["CSS Grid"]},
-        {"title": "DevFolio", "path": "07-devfolio", "desc": "Portfolio template with Bootstrap", "tags": ["Bootstrap"]},
-        {"title": "JS Basics", "path": "08-js-basics", "desc": "First JavaScript assignment", "tags": ["JS"]},
-        {"title": "Quote App", "path": "09-quote-app", "desc": "Random quote generator", "tags": ["JS"]}
-       ]},
-      {"id": "udacity-nanodegree", "title": "Udacity Front-End Nanodegree", "path": "courses/udacity-nanodegree",
-       "blurb": "Projects from the Udacity Front-End Web Developer Nanodegree.",
-       "projects": [
-        {"title": "Landing Page", "path": "landing-page", "desc": "Dynamic navigation built from page sections with DOM scripting", "tags": ["JS", "DOM"]},
-        {"title": "Weather Journal", "path": "weather-journal-api", "desc": "Express server + OpenWeatherMap API app (needs Node to run)", "tags": ["Node", "Express", "API"], "live": false}
-       ]}
-     ]},
-    {"id": "challenges", "title": "Challenges", "icon": "🏆", "blurb": "Design challenges and daily mini-builds that sharpen the fundamentals.",
-     "groups": [
-      {"id": "frontend-mentor", "title": "Frontend Mentor", "path": "challenges/frontend-mentor",
-       "blurb": "Real-world designs from Frontend Mentor rebuilt pixel by pixel.",
-       "projects": [
-        {"title": "Stats Preview Card", "path": "stats-preview-card-component", "desc": "Responsive card with image overlay", "tags": ["CSS", "Responsive"]},
-        {"title": "Tip Calculator", "path": "tip-calculator-app", "desc": "Bill splitter with live calculation and validation", "tags": ["JS", "Forms"]},
-        {"title": "Profile Card", "path": "profile-card-component", "desc": "Profile card with background patterns", "tags": ["CSS"]},
-        {"title": "News Homepage", "path": "news-homepage", "desc": "CSS Grid news layout with a mobile menu", "tags": ["CSS Grid", "JS"]}
-       ]},
-      {"id": "50-projects", "title": "50 Projects Challenge", "path": "challenges/50-projects", "gallery": true,
-       "blurb": "Small, self-contained HTML, CSS and JavaScript builds, one at a time.",
-       "projects": [
-        {"title": "Animated Navigation", "path": "animated-navigation", "desc": "Nav bar that expands and collapses with animation", "tags": ["CSS", "JS"]},
-        {"title": "Background Slider", "path": "background-slider", "desc": "Full-screen image slider with a blurred background", "tags": ["JS"]},
-        {"title": "Blurry Loading", "path": "blurry-loading", "desc": "Background that sharpens as a counter climbs", "tags": ["JS"]},
-        {"title": "Dad Jokes", "path": "dad-jokes", "desc": "Random jokes fetched from an API", "tags": ["JS", "fetch"]},
-        {"title": "Drink Water", "path": "drink-water", "desc": "Daily water-intake tracker with filling cups", "tags": ["JS"]},
-        {"title": "Event Keycodes", "path": "event-keycodes", "desc": "Shows key, keyCode and code for any key", "tags": ["JS"]},
-        {"title": "Expanding Cards", "path": "expanding-cards", "desc": "Image panels that expand on click", "tags": ["CSS", "JS"]},
-        {"title": "FAQ Boxes", "path": "faq-boxes", "desc": "Collapsible FAQ accordion", "tags": ["JS"]},
-        {"title": "Form Wave Animation", "path": "form-wave-animation", "desc": "Login form with wave-animated labels", "tags": ["CSS", "JS"]},
-        {"title": "Hidden Search", "path": "hidden-search", "desc": "Search box that slides open from an icon", "tags": ["CSS"]},
-        {"title": "Increment Container", "path": "increment-container", "desc": "Animated counters for social stats", "tags": ["JS"]},
-        {"title": "Movie App", "path": "movie-app", "desc": "Movie search and browse with the TMDB API", "tags": ["JS", "API"]},
-        {"title": "Progress Steps", "path": "progress-steps", "desc": "Step indicator with next and previous", "tags": ["JS"]},
-        {"title": "Random Choice Picker", "path": "random-choice-picker", "desc": "Type choices and let it pick one", "tags": ["JS"]},
-        {"title": "Rotating Navigation", "path": "rotating-navigation", "desc": "Page rotates to reveal a side menu", "tags": ["CSS"]},
-        {"title": "Scroll Animation", "path": "scroll-animation", "desc": "Boxes that slide in as you scroll", "tags": ["JS"]},
-        {"title": "Sound Board", "path": "sound-board", "desc": "Buttons that play short sound clips", "tags": ["JS", "Audio"]},
-        {"title": "Split Landing Page", "path": "split-landing-page", "desc": "Two-sided page that expands on hover", "tags": ["CSS"]},
-        {"title": "Theme Clock", "path": "theme-clock", "desc": "Analog and digital clock with dark mode", "tags": ["JS"]}
-       ]}
-     ]},
-    {"id": "templates", "title": "Templates", "icon": "🎨", "blurb": "Full landing pages built from professional designs with Bootstrap.",
-     "groups": [
-      {"id": "bootstrap-templates", "title": "Bootstrap Templates", "path": "templates",
-       "blurb": "Design-to-code builds with Bootstrap 5.",
-       "projects": [
-        {"title": "Bondi Landing Page", "path": "bondi-landing-page", "desc": "Graphberry's Bondi design built with Bootstrap 5", "tags": ["Bootstrap 5", "Font Awesome"]},
-        {"title": "Bootstrap Ninja", "path": "bootstrap-ninja", "desc": "Landing page built while following a Bootstrap tutorial", "tags": ["Bootstrap"]}
-       ]}
-     ]},
-    {"id": "mini-projects", "title": "Mini Projects", "icon": "🕹️", "blurb": "Vanilla JavaScript games and small pages built while learning.",
-     "groups": [
-      {"id": "vanilla", "title": "Games and Pages", "path": "mini-projects",
-       "blurb": "Plain HTML, CSS and JavaScript, no frameworks.",
-       "projects": [
-        {"title": "Simon Game", "path": "simon-game", "desc": "Memory game with colors and sounds", "tags": ["JS", "jQuery", "Audio"]},
-        {"title": "Drum Kit", "path": "drum-kit", "desc": "Play drums with the keyboard or mouse", "tags": ["JS", "Audio"]},
-        {"title": "Brick Paper Scissors", "path": "brick-paper-scissors", "desc": "Rock-paper-scissors against the computer", "tags": ["JS"]},
-        {"title": "Dice Game", "path": "dice-game", "desc": "Two-player dice roll on every refresh", "tags": ["JS"]},
-        {"title": "Quote of the Day", "path": "quote-of-the-day", "desc": "Random inspirational quote at the click of a button", "tags": ["JS"]},
-        {"title": "Todo App", "path": "todo-app", "desc": "Vanilla JavaScript to-do list", "tags": ["JS", "DOM"]},
-        {"title": "Pink Portfolio", "path": "pink-portfolio", "desc": "Personal front-end portfolio page", "tags": ["HTML", "CSS", "JS"]},
-        {"title": "Little Lemon", "path": "little-lemon", "desc": "Restaurant landing page", "tags": ["HTML", "CSS"]},
-        {"title": "Hisham Simple CV", "path": "hisham-simple-cv", "desc": "One-page CV site", "tags": ["HTML", "CSS"]},
-        {"title": "Error 404", "path": "error-404", "desc": "Custom 404 error page", "tags": ["HTML", "CSS"]}
-       ]}
-     ]},
-    {"id": "react-apps", "title": "React Apps", "icon": "⚛️", "blurb": "Create React App projects, built so they run in the browser.",
-     "groups": [
-      {"id": "react", "title": "React", "path": "react-apps",
-       "blurb": "Source code in each folder, the built site in its live/ folder. Run locally with npm install then npm start.",
-       "projects": [
-        {"title": "E-commerce v1", "path": "e-commerce-v1", "desc": "Shop front with cart and checkout", "tags": ["React"], "livePath": "live"},
-        {"title": "Note Keeper", "path": "note-keeper", "desc": "Notes app to add and delete notes", "tags": ["React"], "livePath": "live"},
-        {"title": "Portfolio v1", "path": "portfolio-v1", "desc": "First React portfolio site", "tags": ["React", "Router"], "livePath": "live"},
-        {"title": "TRVL", "path": "trvl", "desc": "Travel landing site with video hero", "tags": ["React", "Router"], "livePath": "live"}
-       ]}
-     ]}
+    {
+      "id": "courses",
+      "title": "Courses",
+      "icon": "🎓",
+      "blurb": "Assignments and projects from structured front-end programs.",
+      "groups": [
+        {
+          "id": "route-frontend-diploma",
+          "title": "Route Front-End Diploma",
+          "path": "courses/route-frontend-diploma",
+          "gallery": true,
+          "blurb": "Route Academy diploma assignments: HTML, CSS, Bootstrap and JavaScript.",
+          "projects": [
+            {
+              "title": "Misr Travels",
+              "path": "01-misr-travels",
+              "desc": "Travel agency landing page",
+              "tags": [
+                "HTML",
+                "CSS"
+              ]
+            },
+            {
+              "title": "Registration Form",
+              "path": "02-registration-form",
+              "desc": "HTML form elements",
+              "tags": [
+                "HTML"
+              ]
+            },
+            {
+              "title": "Engage Bakery",
+              "path": "03-engage-bakery",
+              "desc": "Family bakery landing page",
+              "tags": [
+                "HTML",
+                "CSS"
+              ]
+            },
+            {
+              "title": "Fokir",
+              "path": "04-fokir",
+              "desc": "Portfolio landing page",
+              "tags": [
+                "HTML",
+                "CSS"
+              ]
+            },
+            {
+              "title": "Mealify",
+              "path": "05-mealify",
+              "desc": "Food delivery landing page",
+              "tags": [
+                "HTML",
+                "CSS",
+                "JS"
+              ]
+            },
+            {
+              "title": "Grid Masterclass",
+              "path": "06-grid-masterclass",
+              "desc": "CSS Grid layout practice",
+              "tags": [
+                "CSS Grid"
+              ]
+            },
+            {
+              "title": "DevFolio",
+              "path": "07-devfolio",
+              "desc": "Portfolio template with Bootstrap",
+              "tags": [
+                "Bootstrap"
+              ]
+            },
+            {
+              "title": "JS Basics",
+              "path": "08-js-basics",
+              "desc": "First JavaScript assignment",
+              "tags": [
+                "JS"
+              ]
+            },
+            {
+              "title": "Quote App",
+              "path": "09-quote-app",
+              "desc": "Random quote generator",
+              "tags": [
+                "JS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "udacity-nanodegree",
+          "title": "Udacity Front-End Nanodegree",
+          "path": "courses/udacity-nanodegree",
+          "blurb": "Projects from the Udacity Front-End Web Developer Nanodegree.",
+          "projects": [
+            {
+              "title": "Landing Page",
+              "path": "landing-page",
+              "desc": "Dynamic navigation built from page sections with DOM scripting",
+              "tags": [
+                "JS",
+                "DOM"
+              ]
+            },
+            {
+              "title": "Weather Journal",
+              "path": "weather-journal-api",
+              "desc": "Express server + OpenWeatherMap API app (needs Node to run)",
+              "tags": [
+                "Node",
+                "Express",
+                "API"
+              ],
+              "live": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "challenges",
+      "title": "Challenges",
+      "icon": "🏆",
+      "blurb": "Design challenges and daily mini-builds that sharpen the fundamentals.",
+      "groups": [
+        {
+          "id": "frontend-mentor",
+          "title": "Frontend Mentor",
+          "path": "challenges/frontend-mentor",
+          "blurb": "Real-world designs from Frontend Mentor rebuilt pixel by pixel.",
+          "projects": [
+            {
+              "title": "Stats Preview Card",
+              "path": "stats-preview-card-component",
+              "desc": "Responsive card with image overlay",
+              "tags": [
+                "CSS",
+                "Responsive"
+              ]
+            },
+            {
+              "title": "Tip Calculator",
+              "path": "tip-calculator-app",
+              "desc": "Bill splitter with live calculation and validation",
+              "tags": [
+                "JS",
+                "Forms"
+              ]
+            },
+            {
+              "title": "Profile Card",
+              "path": "profile-card-component",
+              "desc": "Profile card with background patterns",
+              "tags": [
+                "CSS"
+              ]
+            },
+            {
+              "title": "News Homepage",
+              "path": "news-homepage",
+              "desc": "CSS Grid news layout with a mobile menu",
+              "tags": [
+                "CSS Grid",
+                "JS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "50-projects",
+          "title": "50 Projects Challenge",
+          "path": "challenges/50-projects",
+          "gallery": true,
+          "blurb": "Small, self-contained HTML, CSS and JavaScript builds, one at a time.",
+          "projects": [
+            {
+              "title": "Animated Navigation",
+              "path": "animated-navigation",
+              "desc": "Nav bar that expands and collapses with animation",
+              "tags": [
+                "CSS",
+                "JS"
+              ]
+            },
+            {
+              "title": "Background Slider",
+              "path": "background-slider",
+              "desc": "Full-screen image slider with a blurred background",
+              "tags": [
+                "JS"
+              ]
+            },
+            {
+              "title": "Blurry Loading",
+              "path": "blurry-loading",
+              "desc": "Background that sharpens as a counter climbs",
+              "tags": [
+                "JS"
+              ]
+            },
+            {
+              "title": "Dad Jokes",
+              "path": "dad-jokes",
+              "desc": "Random jokes fetched from an API",
+              "tags": [
+                "JS",
+                "fetch"
+              ]
+            },
+            {
+              "title": "Drink Water",
+              "path": "drink-water",
+              "desc": "Daily water-intake tracker with filling cups",
+              "tags": [
+                "JS"
+              ]
+            },
+            {
+              "title": "Event Keycodes",
+              "path": "event-keycodes",
+              "desc": "Shows key, keyCode and code for any key",
+              "tags": [
+                "JS"
+              ]
+            },
+            {
+              "title": "Expanding Cards",
+              "path": "expanding-cards",
+              "desc": "Image panels that expand on click",
+              "tags": [
+                "CSS",
+                "JS"
+              ]
+            },
+            {
+              "title": "FAQ Boxes",
+              "path": "faq-boxes",
+              "desc": "Collapsible FAQ accordion",
+              "tags": [
+                "JS"
+              ]
+            },
+            {
+              "title": "Form Wave Animation",
+              "path": "form-wave-animation",
+              "desc": "Login form with wave-animated labels",
+              "tags": [
+                "CSS",
+                "JS"
+              ]
+            },
+            {
+              "title": "Hidden Search",
+              "path": "hidden-search",
+              "desc": "Search box that slides open from an icon",
+              "tags": [
+                "CSS"
+              ]
+            },
+            {
+              "title": "Increment Container",
+              "path": "increment-container",
+              "desc": "Animated counters for social stats",
+              "tags": [
+                "JS"
+              ]
+            },
+            {
+              "title": "Movie App",
+              "path": "movie-app",
+              "desc": "Movie search and browse with the TMDB API",
+              "tags": [
+                "JS",
+                "API"
+              ]
+            },
+            {
+              "title": "Progress Steps",
+              "path": "progress-steps",
+              "desc": "Step indicator with next and previous",
+              "tags": [
+                "JS"
+              ]
+            },
+            {
+              "title": "Random Choice Picker",
+              "path": "random-choice-picker",
+              "desc": "Type choices and let it pick one",
+              "tags": [
+                "JS"
+              ]
+            },
+            {
+              "title": "Rotating Navigation",
+              "path": "rotating-navigation",
+              "desc": "Page rotates to reveal a side menu",
+              "tags": [
+                "CSS"
+              ]
+            },
+            {
+              "title": "Scroll Animation",
+              "path": "scroll-animation",
+              "desc": "Boxes that slide in as you scroll",
+              "tags": [
+                "JS"
+              ]
+            },
+            {
+              "title": "Sound Board",
+              "path": "sound-board",
+              "desc": "Buttons that play short sound clips",
+              "tags": [
+                "JS",
+                "Audio"
+              ]
+            },
+            {
+              "title": "Split Landing Page",
+              "path": "split-landing-page",
+              "desc": "Two-sided page that expands on hover",
+              "tags": [
+                "CSS"
+              ]
+            },
+            {
+              "title": "Theme Clock",
+              "path": "theme-clock",
+              "desc": "Analog and digital clock with dark mode",
+              "tags": [
+                "JS"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "templates",
+      "title": "Templates",
+      "icon": "🎨",
+      "blurb": "Full landing pages built from professional designs with Bootstrap.",
+      "groups": [
+        {
+          "id": "bootstrap-templates",
+          "title": "Bootstrap Templates",
+          "path": "templates",
+          "blurb": "Design-to-code builds with Bootstrap 5.",
+          "projects": [
+            {
+              "title": "Bondi Landing Page",
+              "path": "bondi-landing-page",
+              "desc": "Graphberry's Bondi design built with Bootstrap 5",
+              "tags": [
+                "Bootstrap 5",
+                "Font Awesome"
+              ]
+            },
+            {
+              "title": "Bootstrap Ninja",
+              "path": "bootstrap-ninja",
+              "desc": "Landing page built while following a Bootstrap tutorial",
+              "tags": [
+                "Bootstrap"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mini-projects",
+      "title": "Mini Projects",
+      "icon": "🕹️",
+      "blurb": "Vanilla JavaScript games and small pages built while learning.",
+      "groups": [
+        {
+          "id": "vanilla",
+          "title": "Games and Pages",
+          "path": "mini-projects",
+          "blurb": "Plain HTML, CSS and JavaScript, no frameworks.",
+          "projects": [
+            {
+              "title": "Simon Game",
+              "path": "simon-game",
+              "desc": "Memory game with colors and sounds",
+              "tags": [
+                "JS",
+                "jQuery",
+                "Audio"
+              ]
+            },
+            {
+              "title": "Drum Kit",
+              "path": "drum-kit",
+              "desc": "Play drums with the keyboard or mouse",
+              "tags": [
+                "JS",
+                "Audio"
+              ]
+            },
+            {
+              "title": "Brick Paper Scissors",
+              "path": "brick-paper-scissors",
+              "desc": "Rock-paper-scissors against the computer",
+              "tags": [
+                "JS"
+              ]
+            },
+            {
+              "title": "Dice Game",
+              "path": "dice-game",
+              "desc": "Two-player dice roll on every refresh",
+              "tags": [
+                "JS"
+              ]
+            },
+            {
+              "title": "Quote of the Day",
+              "path": "quote-of-the-day",
+              "desc": "Random inspirational quote at the click of a button",
+              "tags": [
+                "JS"
+              ]
+            },
+            {
+              "title": "Todo App",
+              "path": "todo-app",
+              "desc": "Vanilla JavaScript to-do list",
+              "tags": [
+                "JS",
+                "DOM"
+              ]
+            },
+            {
+              "title": "Pink Portfolio",
+              "path": "pink-portfolio",
+              "desc": "Personal front-end portfolio page",
+              "tags": [
+                "HTML",
+                "CSS",
+                "JS"
+              ]
+            },
+            {
+              "title": "Little Lemon",
+              "path": "little-lemon",
+              "desc": "Restaurant landing page",
+              "tags": [
+                "HTML",
+                "CSS"
+              ]
+            },
+            {
+              "title": "Hisham Simple CV",
+              "path": "hisham-simple-cv",
+              "desc": "One-page CV site",
+              "tags": [
+                "HTML",
+                "CSS"
+              ]
+            },
+            {
+              "title": "Error 404",
+              "path": "error-404",
+              "desc": "Custom 404 error page",
+              "tags": [
+                "HTML",
+                "CSS"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "react-apps",
+      "title": "React Apps",
+      "icon": "⚛️",
+      "blurb": "Create React App projects, built so they run in the browser.",
+      "groups": [
+        {
+          "id": "react",
+          "title": "React",
+          "path": "react-apps",
+          "blurb": "Source code in each folder, the built site in its live/ folder. Run locally with npm install then npm start.",
+          "projects": [
+            {
+              "title": "E-commerce v1",
+              "path": "e-commerce-v1",
+              "desc": "Shop front with cart and checkout",
+              "tags": [
+                "React"
+              ],
+              "livePath": "live"
+            },
+            {
+              "title": "Note Keeper",
+              "path": "note-keeper",
+              "desc": "Notes app to add and delete notes",
+              "tags": [
+                "React"
+              ],
+              "livePath": "live"
+            },
+            {
+              "title": "Portfolio v1",
+              "path": "portfolio-v1",
+              "desc": "First React portfolio site",
+              "tags": [
+                "React",
+                "Router"
+              ],
+              "livePath": "live"
+            },
+            {
+              "title": "TRVL",
+              "path": "trvl",
+              "desc": "Travel landing site with video hero",
+              "tags": [
+                "React",
+                "Router"
+              ],
+              "livePath": "live"
+            }
+          ]
+        }
+      ]
+    }
   ]
 }
