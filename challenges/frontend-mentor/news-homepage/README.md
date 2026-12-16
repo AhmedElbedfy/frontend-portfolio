@@ -29,8 +29,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [GitHub Repo](https://github.com/AhmedElbedfy/Frontend-Mentor/tree/main/news-homepage-main)
-- Live Site URL: [Live site](https://ahmedelbedfy.github.io/Frontend-Mentor/news-homepage-main/)
+- Solution URL: [GitHub Repo](https://github.com/AhmedElbedfy/frontend-portfolio/tree/main/challenges/frontend-mentor/news-homepage)
+- Live Site URL: [Live site](https://ahmedelbedfy.github.io/frontend-portfolio/challenges/frontend-mentor/news-homepage/)
 
 ### Built with
 

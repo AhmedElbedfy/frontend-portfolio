@@ -2,7 +2,7 @@
 
 <p align="center">
   A small JavaScript app that shows a random inspirational quote with its author at the click of a button.<br><br>
-  <a href="https://ahmedelbedfy.github.io/Rand-Route-temp/"><strong>🌐 Try it live →</strong></a>
+  <a href="https://ahmedelbedfy.github.io/frontend-portfolio/mini-projects/quote-of-the-day/"><strong>🌐 Try it live →</strong></a>
 </p>
 
 ---
@@ -17,7 +17,7 @@
 ## 🗂️ Structure
 
 ```text
-Rand-Route-temp/
+quote-of-the-day/
 ├── index.html
 ├── favicon.svg
 ├── css/
@@ -41,8 +41,8 @@ Append an object to the `quotes` array in `js/index.js`:
 ## 💻 Run locally
 
 ```bash
-git clone https://github.com/AhmedElbedfy/Rand-Route-temp.git
-cd Rand-Route-temp
+git clone https://github.com/AhmedElbedfy/frontend-portfolio.git
+cd frontend-portfolio/mini-projects/quote-of-the-day
 python3 -m http.server 8000
 # open http://localhost:8000
 ```
