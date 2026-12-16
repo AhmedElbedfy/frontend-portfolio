@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Route Front-End Diploma</title>
+  <meta name="description" content="My assignments from the Route Academy front-end diploma: HTML, CSS, Bootstrap and JavaScript.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <style>
+    :root { --bg:#0f172a; --card:#1e293b; --text:#e2e8f0; --muted:#94a3b8; --accent:#22c55e; }
+    @media (prefers-color-scheme: light) { :root { --bg:#f8fafc; --card:#ffffff; --text:#0f172a; --muted:#475569; } }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); min-height:100vh; }
+    header { text-align:center; padding:3.5rem 1rem 2rem; }
+    header .logo { font-size:3rem; }
+    h1 { font-size:clamp(1.8rem,4vw,2.6rem); margin:.5rem 0; }
+    header p { color:var(--muted); max-width:640px; margin:0 auto; line-height:1.6; }
+    main { max-width:1100px; margin:0 auto; padding:1rem 1.25rem 3rem; display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:1rem; }
+    .card { display:flex; flex-direction:column; gap:.35rem; background:var(--card); border:1px solid color-mix(in srgb,var(--muted) 25%,transparent); border-radius:14px; padding:1.1rem 1.2rem; color:inherit; text-decoration:none; transition:transform .15s,border-color .15s; }
+    .card:hover, .card:focus-visible { transform:translateY(-3px); border-color:var(--accent); outline:none; }
+    .num { font-weight:700; color:var(--accent); font-size:.85rem; letter-spacing:.05em; }
+    .name { font-weight:600; font-size:1.05rem; text-transform:capitalize; }
+    .desc { color:var(--muted); font-size:.9rem; line-height:1.4; }
+    footer { text-align:center; color:var(--muted); padding:2rem 1rem; font-size:.9rem; }
+    footer a { color:var(--accent); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">🎓</div>
+    <h1>Route Front-End Diploma</h1>
+    <p>My assignments from the Route Academy front-end diploma: HTML, CSS, Bootstrap and JavaScript.</p>
+  </header>
+  <main>
+      <a class="card" href="1st-assignment/">
+        <span class="num">01</span>
+        <span class="name">Misr Travels</span>
+        <span class="desc">Travel agency landing page</span>
+      </a>
+      <a class="card" href="2nd-assignment/">
+        <span class="num">02</span>
+        <span class="name">Registration Form</span>
+        <span class="desc">HTML form elements and validation</span>
+      </a>
+      <a class="card" href="3rd-assignment/">
+        <span class="num">03</span>
+        <span class="name">Engage Bakery</span>
+        <span class="desc">Family bakery landing page</span>
+      </a>
+      <a class="card" href="4th-assignment/">
+        <span class="num">04</span>
+        <span class="name">Fokir</span>
+        <span class="desc">Portfolio landing page</span>
+      </a>
+      <a class="card" href="5th-assignment/">
+        <span class="num">05</span>
+        <span class="name">Mealify</span>
+        <span class="desc">Food delivery landing page</span>
+      </a>
+      <a class="card" href="6th-assignment/">
+        <span class="num">06</span>
+        <span class="name">Grid Masterclass</span>
+        <span class="desc">CSS Grid layout practice</span>
+      </a>
+      <a class="card" href="7th-assignment/">
+        <span class="num">07</span>
+        <span class="name">DevFolio</span>
+        <span class="desc">Portfolio template built with Bootstrap</span>
+      </a>
+      <a class="card" href="8th-assignment/">
+        <span class="num">08</span>
+        <span class="name">First JS Assignment</span>
+        <span class="desc">JavaScript basics</span>
+      </a>
+      <a class="card" href="9th-assignment/">
+        <span class="num">09</span>
+        <span class="name">Quote App</span>
+        <span class="desc">Random quote generator in JavaScript</span>
+      </a>
+  </main>
+  <footer>
+    <a href="https://github.com/AhmedElbedfy/Route-Frontend-Diploma">Source on GitHub</a> · Ahmed Khaled
+  </footer>
+</body>
+</html>
