@@ -344,37 +344,37 @@ function AboutMe() {
 
                         <div className="certificate-box">
                             <a href="https://s3-us-west-2.amazonaws.com/udacity-printer/production/certificates/8d141023-f1c7-42db-9892-9a562306f468.pdf" rel="noopener noreferrer" target="_blank">
-                                <img className="certificate-image" src="/images/about/Udacity Nanodefree Graduation Certificate.jpg" alt="certificate" />
+                                <img className="certificate-image" src="images/about/Udacity Nanodefree Graduation Certificate.jpg" alt="certificate" />
                             </a>
                         </div>
 
                         <div className="certificate-box">
                             <a href="https://confirm.udacity.com/XCGLWCUG" rel="noopener noreferrer" target="_blank">
-                                <img className="certificate-image" src="/images/about/webDevProf.jpg" alt="certificate" />
+                                <img className="certificate-image" src="images/about/webDevProf.jpg" alt="certificate" />
                             </a>
                         </div>
 
                         <div className="certificate-box">
                             <a href="https://confirm.udacity.com/XCGLWCUG" rel="noopener noreferrer" target="_blank">
-                                <img className="certificate-image" src="/images/about/pyCapeStone.jpg" alt="certificate" />
+                                <img className="certificate-image" src="images/about/pyCapeStone.jpg" alt="certificate" />
                             </a>
                         </div>
 
                         <div className="certificate-box">
                             <a href="https://www.coursera.org/account/accomplishments/certificate/WD4RXHDAC4VY" rel="noopener noreferrer" target="_blank">
-                                <img className="certificate-image" src="/images/about/introToHtml.jpg" alt="certificate" />
+                                <img className="certificate-image" src="images/about/introToHtml.jpg" alt="certificate" />
                             </a>
                         </div>
 
                         <div className="certificate-box">
                             <a href="https://www.coursera.org/account/accomplishments/certificate/B2W9RSYN9G7G" rel="noopener noreferrer" target="_blank">
-                                <img className="certificate-image" src="/images/about/databasePy.jpg" alt="certificate" />
+                                <img className="certificate-image" src="images/about/databasePy.jpg" alt="certificate" />
                             </a>
                         </div>
 
                         <div className="certificate-box">
                             <a href="https://www-origin.coursera.org/account/accomplishments/certificate/TRZ65K2MKPGF" rel="noopener noreferrer" target="_blank">
-                                <img className="certificate-image" src="/images/about/crashCourseOnPython.jpg" alt="certificate" />
+                                <img className="certificate-image" src="images/about/crashCourseOnPython.jpg" alt="certificate" />
                             </a>
                         </div>
 
@@ -386,7 +386,7 @@ function AboutMe() {
 
                         <div className="certificate-box">
                             <a href="https://www-origin.coursera.org/account/accomplishments/certificate/25629M7LKJJM" rel="noopener noreferrer" target="_blank">
-                                <img className="certificate-image" src="/images/about/Py4e.jpg" alt="certificate" />
+                                <img className="certificate-image" src="images/about/Py4e.jpg" alt="certificate" />
                             </a>
                         </div>
 

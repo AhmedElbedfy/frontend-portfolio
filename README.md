@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/img/favicon.svg" width="88" alt="Frontend Portfolio logo"></p>
 <h1 align="center">Frontend Portfolio</h1>
 <p align="center">
-  Every front-end project I built while learning, in one place: <strong>50 projects</strong>, <strong>45 live demos</strong>, grouped by where they came from.<br><br>
+  Every front-end project I built while learning, in one place: <strong>50 projects</strong>, <strong>49 live demos</strong>, grouped by where they came from.<br><br>
   <a href="https://ahmedelbedfy.github.io/frontend-portfolio/"><strong>🌐 Open the showcase →</strong></a>
 </p>
 
@@ -122,16 +122,16 @@ Vanilla JavaScript games and small pages built while learning.
 
 ## ⚛️ React Apps
 
-Create React App projects. Source code only: they need a build step to run.
+Create React App projects, built so they run in the browser.
 
 ### React
 
 | # | Project | What it is | Live demo | Code |
 |:-:|---|---|---|---|
-| 01 | **E-commerce v1** | Shop front with cart and checkout | code only | [`react-apps/e-commerce-v1`](react-apps/e-commerce-v1) |
-| 02 | **Note Keeper** | Notes app to add and delete notes | code only | [`react-apps/note-keeper`](react-apps/note-keeper) |
-| 03 | **Portfolio v1** | First React portfolio site | code only | [`react-apps/portfolio-v1`](react-apps/portfolio-v1) |
-| 04 | **TRVL** | Travel landing site with video hero | code only | [`react-apps/trvl`](react-apps/trvl) |
+| 01 | **E-commerce v1** | Shop front with cart and checkout | [https://ahmedelbedfy.github.io/frontend-portfolio/react-apps/e-commerce-v1/live/](https://ahmedelbedfy.github.io/frontend-portfolio/react-apps/e-commerce-v1/live/) | [`react-apps/e-commerce-v1`](react-apps/e-commerce-v1) |
+| 02 | **Note Keeper** | Notes app to add and delete notes | [https://ahmedelbedfy.github.io/frontend-portfolio/react-apps/note-keeper/live/](https://ahmedelbedfy.github.io/frontend-portfolio/react-apps/note-keeper/live/) | [`react-apps/note-keeper`](react-apps/note-keeper) |
+| 03 | **Portfolio v1** | First React portfolio site | [https://ahmedelbedfy.github.io/frontend-portfolio/react-apps/portfolio-v1/live/](https://ahmedelbedfy.github.io/frontend-portfolio/react-apps/portfolio-v1/live/) | [`react-apps/portfolio-v1`](react-apps/portfolio-v1) |
+| 04 | **TRVL** | Travel landing site with video hero | [https://ahmedelbedfy.github.io/frontend-portfolio/react-apps/trvl/live/](https://ahmedelbedfy.github.io/frontend-portfolio/react-apps/trvl/live/) | [`react-apps/trvl`](react-apps/trvl) |
 
 ## 🛠️ Built with
 

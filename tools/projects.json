@@ -82,15 +82,15 @@
         {"title": "Error 404", "path": "error-404", "desc": "Custom 404 error page", "tags": ["HTML", "CSS"]}
        ]}
      ]},
-    {"id": "react-apps", "title": "React Apps", "icon": "⚛️", "blurb": "Create React App projects. Source code only: they need a build step to run.",
+    {"id": "react-apps", "title": "React Apps", "icon": "⚛️", "blurb": "Create React App projects, built so they run in the browser.",
      "groups": [
       {"id": "react", "title": "React", "path": "react-apps",
-       "blurb": "Run with npm install then npm start.",
+       "blurb": "Source code in each folder, the built site in its live/ folder. Run locally with npm install then npm start.",
        "projects": [
-        {"title": "E-commerce v1", "path": "e-commerce-v1", "desc": "Shop front with cart and checkout", "tags": ["React"], "live": false},
-        {"title": "Note Keeper", "path": "note-keeper", "desc": "Notes app to add and delete notes", "tags": ["React"], "live": false},
-        {"title": "Portfolio v1", "path": "portfolio-v1", "desc": "First React portfolio site", "tags": ["React", "Router"], "live": false},
-        {"title": "TRVL", "path": "trvl", "desc": "Travel landing site with video hero", "tags": ["React", "Router"], "live": false}
+        {"title": "E-commerce v1", "path": "e-commerce-v1", "desc": "Shop front with cart and checkout", "tags": ["React"], "livePath": "live"},
+        {"title": "Note Keeper", "path": "note-keeper", "desc": "Notes app to add and delete notes", "tags": ["React"], "livePath": "live"},
+        {"title": "Portfolio v1", "path": "portfolio-v1", "desc": "First React portfolio site", "tags": ["React", "Router"], "livePath": "live"},
+        {"title": "TRVL", "path": "trvl", "desc": "Travel landing site with video hero", "tags": ["React", "Router"], "livePath": "live"}
        ]}
      ]}
   ]

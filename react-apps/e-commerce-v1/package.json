@@ -15,7 +15,7 @@
     "react-dom": "^17.0.1",
     "react-hook-form": "^6.13.1",
     "react-router-dom": "^5.2.0",
-    "react-scripts": "4.0.1",
+    "react-scripts": "^4.0.3",
     "web-vitals": "^0.2.4"
   },
   "scripts": {
@@ -41,5 +41,11 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "homepage": ".",
+  "overrides": {
+    "postcss-safe-parser": {
+      "postcss": "8.4.31"
+    }
   }
 }

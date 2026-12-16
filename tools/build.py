@@ -21,7 +21,7 @@ for cat in data["categories"]:
             p["live"] = p.get("live", True)
             p["code"] = f"{REPO}/tree/main/{full}"
             if p["live"]:
-                p["url"] = f"{full}/"
+                p["url"] = f'{full}/{p["livePath"]}/' if p.get("livePath") else f"{full}/"
                 live_total += 1
             total += 1
         if group.get("gallery"):

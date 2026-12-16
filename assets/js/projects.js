@@ -667,13 +667,13 @@ window.PORTFOLIO = {
       "id": "react-apps",
       "title": "React Apps",
       "icon": "⚛️",
-      "blurb": "Create React App projects. Source code only: they need a build step to run.",
+      "blurb": "Create React App projects, built so they run in the browser.",
       "groups": [
         {
           "id": "react",
           "title": "React",
           "path": "react-apps",
-          "blurb": "Run with npm install then npm start.",
+          "blurb": "Source code in each folder, the built site in its live/ folder. Run locally with npm install then npm start.",
           "projects": [
             {
               "title": "E-commerce v1",
@@ -682,9 +682,11 @@ window.PORTFOLIO = {
               "tags": [
                 "React"
               ],
-              "live": false,
+              "livePath": "live",
               "full": "react-apps/e-commerce-v1",
-              "code": "https://github.com/AhmedElbedfy/frontend-portfolio/tree/main/react-apps/e-commerce-v1"
+              "live": true,
+              "code": "https://github.com/AhmedElbedfy/frontend-portfolio/tree/main/react-apps/e-commerce-v1",
+              "url": "react-apps/e-commerce-v1/live/"
             },
             {
               "title": "Note Keeper",
@@ -693,9 +695,11 @@ window.PORTFOLIO = {
               "tags": [
                 "React"
               ],
-              "live": false,
+              "livePath": "live",
               "full": "react-apps/note-keeper",
-              "code": "https://github.com/AhmedElbedfy/frontend-portfolio/tree/main/react-apps/note-keeper"
+              "live": true,
+              "code": "https://github.com/AhmedElbedfy/frontend-portfolio/tree/main/react-apps/note-keeper",
+              "url": "react-apps/note-keeper/live/"
             },
             {
               "title": "Portfolio v1",
@@ -705,9 +709,11 @@ window.PORTFOLIO = {
                 "React",
                 "Router"
               ],
-              "live": false,
+              "livePath": "live",
               "full": "react-apps/portfolio-v1",
-              "code": "https://github.com/AhmedElbedfy/frontend-portfolio/tree/main/react-apps/portfolio-v1"
+              "live": true,
+              "code": "https://github.com/AhmedElbedfy/frontend-portfolio/tree/main/react-apps/portfolio-v1",
+              "url": "react-apps/portfolio-v1/live/"
             },
             {
               "title": "TRVL",
@@ -717,9 +723,11 @@ window.PORTFOLIO = {
                 "React",
                 "Router"
               ],
-              "live": false,
+              "livePath": "live",
               "full": "react-apps/trvl",
-              "code": "https://github.com/AhmedElbedfy/frontend-portfolio/tree/main/react-apps/trvl"
+              "live": true,
+              "code": "https://github.com/AhmedElbedfy/frontend-portfolio/tree/main/react-apps/trvl",
+              "url": "react-apps/trvl/live/"
             }
           ]
         }
@@ -728,7 +736,7 @@ window.PORTFOLIO = {
   ],
   "stats": {
     "projects": 50,
-    "live": 45,
+    "live": 49,
     "categories": 5
   }
 };
