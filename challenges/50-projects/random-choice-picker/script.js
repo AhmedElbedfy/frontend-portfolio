@@ -1,7 +1,7 @@
 const tagsEl = document.getElementById('tags')
 const textarea = document.getElementById('textarea')
 
-textarea.focus()
+if (window.self === window.top) textarea.focus() // skip when shown as a preview, so it can't pull the showcase page
 
 textarea.addEventListener('keyup', (e) => {
     createTags(e.target.value)
