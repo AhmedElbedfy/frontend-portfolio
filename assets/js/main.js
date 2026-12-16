@@ -125,6 +125,32 @@
   }
   search.addEventListener("input", render);
 
+  // Top nav: a section hidden by the current filter or search can't be scrolled to,
+  // so show everything again first, then jump to the section.
+  function goTo(id, smooth) {
+    var sec = document.getElementById(id);
+    if (!sec) return;
+    if (sec.hidden) {
+      active = "all";
+      search.value = "";
+      render();
+    }
+    sec.scrollIntoView({ behavior: smooth ? "smooth" : "auto", block: "start" });
+  }
+  nav.addEventListener("click", function (e) {
+    var a = e.target.closest("a[href^='#']");
+    if (!a) return;
+    e.preventDefault();
+    var id = a.getAttribute("href").slice(1);
+    goTo(id, true);
+    if (history.replaceState) history.replaceState(null, "", "#" + id);
+  });
+  // Sections are built by this script, so a #section link opened from outside needs a nudge.
+  if (location.hash.length > 1) {
+    var start = decodeURIComponent(location.hash.slice(1));
+    requestAnimationFrame(function () { goTo(start, false); });
+  }
+
   // Theme toggle
   document.getElementById("themeToggle").addEventListener("click", function () {
     var root = document.documentElement;
