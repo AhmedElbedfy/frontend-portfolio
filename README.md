@@ -1,88 +1,67 @@
-## Evaluate News Article with Natural Language Processing
+<h1 align="center">📰 Sentiment Analyzer: Evaluate a News Article with NLP</h1>
 
-Project at [Udacity](https://www.udacity.com/course/react-nanodegree--nd019) Become a Frontend Developer Nanodegree
-program.
-
-This project aims to build a web tool that allows users to run Natural Language Processing (NLP) on articles or blogs
-found on other websites. When a user submits a URL of an article, the web page then dispalys sentiment analysis returned
-from [meaningcloud API](https://www.meaningcloud.com/products/sentiment-analysis), based on the contents of the article.
-
-## Table of Contents
-
--   [Description](#evaluate-news-article-with-natural-language-processing)
--   [Build Tools](#build-tools)
--   [Installation](#installation)
--   [To Run Project](#to-run-project)
-
-## Build Tools
-
--   HTML
--   CSS
--   JavaScript
--   Node
--   Express
--   Webpack
--   meaningcloud API
--   Jest
--   Workbox
-
-## Installation
-
-Make sure Node and npm are installed from the terminal.
-
-```
-node -v
-npm -v
-```
-
-1. Move to the project folder
-
-```
-cd <project directory>
-```
-
-2. Clone the repo
-
-```
-git clone <repo>
-```
-
-3. Install npm
-
-```
-npm install
-```
-
-4. Sign up for an API key at [meaningcloud.com](https://www.meaningcloud.com/developer/create-account)
-
-5. Configure environment variables using dotenv package
-    1. Install the dotenv package
-    ```
-    npm install dotenv
-    ```
-    2. Create a new `.env` file in the root of your project
-    3. Fill the `.env` file with your API key like this:
-    ```
-    API_KEY=**************************
-    ```
-6. Start the project
-
-| Command | Action |
-| :-----: | :----: |
-
-### To Run Project
-
-**(Currently, prod mode allows you to see the results of the API fetch)**:
-
--   cd into your new folder and run in prod mode
--   `npm install`
--   `npm run build-prod to generate a dist folder for prod`
--   `npm run start to run the Express server on port 8080`
-
-**Note:** The web page can be accessed with `localhost:8080`
-
-8. Open browser at http://localhost:8081/
+<p align="center">
+  Paste the URL of an article or blog post and get its sentiment analysis (polarity, subjectivity, agreement, confidence, irony) from the <strong>MeaningCloud</strong> API.<br>
+  Project from Udacity's <strong>Front-End Web Developer Nanodegree</strong>.
+</p>
 
 ---
 
-Made with ❤️️ and javascript
+## ⚙️ How it works
+
+```text
+Browser (form) ──POST url──▶ Express server ──▶ MeaningCloud Sentiment API
+       ▲                         │
+       └──── JSON results ◀──────┘
+```
+
+1. The client checks that the input is a valid URL (`checkURL.js`).
+2. It posts the URL to the Express server (`formHandler.js`).
+3. The server calls MeaningCloud with the API key from `.env` and returns the analysis.
+4. The client renders the results on the page.
+
+The API key stays on the server, so this app needs Node.js running and cannot be hosted as a static GitHub Pages site.
+
+## 🛠️ Built with
+
+- **Node.js** and **Express** (with `cors`, `body-parser`, `dotenv`)
+- **Webpack** (separate dev and prod configs), **Babel**, **Sass**
+- **Axios**
+- **Jest** for tests
+- [MeaningCloud Sentiment Analysis API](https://www.meaningcloud.com/products/sentiment-analysis)
+
+## 🗂️ Structure
+
+```text
+src/
+├── client/
+│   ├── index.js
+│   ├── js/          # formHandler.js, checkURL.js
+│   ├── styles/      # Sass partials
+│   ├── views/       # index.html
+│   └── __test__/    # Jest tests for the client
+└── server/
+    ├── index.js     # Express server (port 8081)
+    ├── mockAPI.js
+    └── __test__/    # Jest tests for the server
+```
+
+## 💻 Run locally
+
+Requires Node.js, npm and a free [MeaningCloud](https://www.meaningcloud.com/developer/create-account) API key.
+
+```bash
+git clone https://github.com/AhmedElbedfy/Sentiment-Analyzer.git
+cd Sentiment-Analyzer
+npm install
+echo "API_KEY=your_meaningcloud_key" > .env
+```
+
+| Command | What it does |
+|---|---|
+| `npm run build-prod` | Builds the client into `dist/` |
+| `npm start` | Starts the Express server on http://localhost:8081 |
+| `npm run build-dev` | Runs the webpack dev server with hot reload |
+| `npm test` | Runs the Jest tests |
+
+Build first, then start the server and open http://localhost:8081.
