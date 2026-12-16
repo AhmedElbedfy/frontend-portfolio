@@ -41,10 +41,13 @@
     return b;
   }
 
-  // Lazy-load live previews when a card scrolls near the viewport
+  // Lazy-load live previews when a card scrolls near the viewport.
+  // While a nav jump is scrolling, nothing loads: a preview that calls focus() on load
+  // (e.g. Random Choice Picker) would otherwise pull the page to itself mid-jump.
+  var jumping = false, jumpTimer = null;
   var io = "IntersectionObserver" in window ? new IntersectionObserver(function (entries) {
     entries.forEach(function (e) {
-      if (!e.isIntersecting) return;
+      if (!e.isIntersecting || jumping) return;
       var box = e.target;
       io.unobserve(box);
       // sandbox without allow-modals: previews can run scripts but cannot open alert/prompt dialogs.
@@ -136,7 +139,21 @@
       search.value = "";
       render();
     }
+    jumping = true;
     sec.scrollIntoView({ behavior: smooth ? "smooth" : "auto", block: "start" });
+    if ("onscrollend" in window) window.addEventListener("scrollend", jumpDone);
+    clearTimeout(jumpTimer);
+    jumpTimer = setTimeout(jumpDone, smooth ? 1500 : 150);
+  }
+  function jumpDone() {
+    window.removeEventListener("scrollend", jumpDone);
+    clearTimeout(jumpTimer);
+    if (!jumping) return;
+    jumping = false;
+    // Re-observe previews that haven't loaded, so the ones now on screen load.
+    if (io) document.querySelectorAll(".preview[data-src]").forEach(function (p) {
+      if (!p.querySelector("iframe")) { io.unobserve(p); io.observe(p); }
+    });
   }
   nav.addEventListener("click", function (e) {
     var a = e.target.closest("a[href^='#']");
