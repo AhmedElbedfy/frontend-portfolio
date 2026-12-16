@@ -94,14 +94,7 @@ function HeroSection() {
                     <h1 ref={element => { hero.current[0] = element; }} className="hero-container--header">Search for <span className="primay-color">Talented</span> Frontend Developer</h1>
                     <h2 ref={element => { hero.current[1] = element; }} ><span className="primay-color">{meetWord}</span> Ahmed Khaled</h2>
                     <div ref={element => { hero.current[2] = element; }} className="hero-btns">
-                        <Button className='btns'
-                            buttonStyle="btn--outline"
-                            buttonSize='btn--large'
-                            buttonLink='/Ahmed Khaled - Frontend Developer.pdf'
-                        >
-                            Download Resume
-                </Button>
-                    </div>
+                                        </div>
                     {/* <div className="hero-btns">
                     <Button className='btns'
                     buttonStyle="btn--primary"
