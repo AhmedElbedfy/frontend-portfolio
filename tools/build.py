@@ -59,6 +59,7 @@ L.append('<p align="center">')
 L.append(f'  Every front-end project I built while learning, in one place: <strong>{total} projects</strong>, '
          f'<strong>{live_total} live demos</strong>, grouped by where they came from.<br><br>')
 L.append(f'  <a href="{SITE}/"><strong>🌐 Open the showcase →</strong></a>'
+         + (f' &nbsp;·&nbsp; <a href="{data["site"]}"><strong>🏠 My site →</strong></a>' if data.get("site") else "")
          + (f' &nbsp;·&nbsp; <a href="{data["resume"]}"><strong>📄 My résumé →</strong></a>' if data.get("resume") else ""))
 L.append('</p>\n\n---\n')
 
@@ -94,8 +95,9 @@ for ci, cat in enumerate(tree_cats):
             name = g["path"].split("/")[-1] + "/"
             L.append(f'{pre}{"└──" if lg else "├──"} {name:<27}# {g["title"]} ({len(g["projects"])})')
     else:
-        names = [p["path"] + "/" for g in groups for p in g["projects"]]
-        L.append(f'{pre}└── {", ".join(names[:3])} … ({len(names)} projects)')
+        names = [p["path"] + "/" for g in groups for p in g["projects"] if not p.get("external")]
+        more = " …" if len(names) > 3 else ""
+        L.append(f'{pre}└── {", ".join(names[:3])}{more} ({len(names)} project{"s" if len(names) != 1 else ""})')
 L.append("```\n")
 
 for cat in cats:
@@ -111,8 +113,8 @@ for cat in cats:
         L.append("|:-:|---|---|---|---|")
         for i, p in enumerate(g["projects"], 1):
             if p.get("external"):
-                repo_name = p["repo"].rstrip("/").split("/")[-1]
-                L.append(f'| {i:02d} | **{p["title"]}** | {p["desc"]} | [{p["url"]}]({p["url"]}) | [`{repo_name}` repo]({p["repo"]}) |')
+                repo_name = p["repo"].rstrip("/").split("github.com/AhmedElbedfy/")[-1].replace("/tree/main", "")
+                L.append(f'| {i:02d} | **{p["title"]}** | {p["desc"]} | [{p["url"]}]({p["url"]}) | [`{repo_name}`]({p["repo"]}) |')
                 continue
             live = f'[{SITE}/{p["url"]}]({SITE}/{p["url"]})' if p["live"] else "code only"
             L.append(f'| {i:02d} | **{p["title"]}** | {p["desc"]} | {live} | [`{p["full"]}`]({p["full"]}) |')
