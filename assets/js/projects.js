@@ -870,11 +870,42 @@ window.PORTFOLIO = {
           ]
         }
       ]
+    },
+    {
+      "id": "linked",
+      "title": "Own Repos",
+      "icon": "🔗",
+      "external": true,
+      "blurb": "Sites that live in their own repos. They're linked here, and their code stays where it is.",
+      "groups": [
+        {
+          "id": "linked-sites",
+          "title": "Own Repos",
+          "path": "linked",
+          "projects": [
+            {
+              "title": "Ahmed Khaled Résumé",
+              "path": "Ahmed",
+              "desc": "One-page résumé: role, career, certifications and projects, in light and dark mode",
+              "tags": [
+                "HTML",
+                "CSS"
+              ],
+              "url": "https://ahmedelbedfy.github.io/Ahmed/",
+              "repo": "https://github.com/AhmedElbedfy/Ahmed",
+              "full": "linked/Ahmed",
+              "live": true,
+              "external": true,
+              "code": "https://github.com/AhmedElbedfy/Ahmed"
+            }
+          ]
+        }
+      ]
     }
   ],
   "stats": {
-    "projects": 53,
-    "live": 51,
-    "categories": 5
+    "projects": 54,
+    "live": 52,
+    "categories": 6
   }
 };
