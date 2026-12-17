@@ -19,6 +19,13 @@ for cat in data["categories"]:
             full = f'{group["path"]}/{p["path"]}'
             p["full"] = full
             p["live"] = p.get("live", True)
+            if p.get("repo"):
+                # A linked project: it lives in its own repo, so point at that repo and its own site.
+                p["external"] = True
+                p["code"] = p["repo"]
+                total += 1
+                live_total += 1 if p["live"] else 0
+                continue
             p["code"] = f"{REPO}/tree/main/{full}"
             if p["live"]:
                 p["url"] = f'{full}/{p["livePath"]}/' if p.get("livePath") else f"{full}/"
@@ -71,8 +78,9 @@ L.append("├── index.html                     # Showcase page (GitHub Pages
 L.append("├── assets/                        # Showcase styles, script, favicon")
 L.append("├── tools/                         # projects.json + build.py (regenerates this README and the showcase data)")
 cats = data["categories"]
-for ci, cat in enumerate(cats):
-    last_cat = ci == len(cats) - 1
+tree_cats = [c for c in cats if not c.get("external")]
+for ci, cat in enumerate(tree_cats):
+    last_cat = ci == len(tree_cats) - 1
     top = cat["id"] + "/"
     L.append(f'{"└──" if last_cat else "├──"} {top:<31}# {cat["title"]}')
     pre = "    " if last_cat else "│   "
@@ -101,6 +109,10 @@ for cat in cats:
         L.append("| # | Project | What it is | Live demo | Code |")
         L.append("|:-:|---|---|---|---|")
         for i, p in enumerate(g["projects"], 1):
+            if p.get("external"):
+                repo_name = p["repo"].rstrip("/").split("/")[-1]
+                L.append(f'| {i:02d} | **{p["title"]}** | {p["desc"]} | [{p["url"]}]({p["url"]}) | [`{repo_name}` repo]({p["repo"]}) |')
+                continue
             live = f'[{SITE}/{p["url"]}]({SITE}/{p["url"]})' if p["live"] else "code only"
             L.append(f'| {i:02d} | **{p["title"]}** | {p["desc"]} | {live} | [`{p["full"]}`]({p["full"]}) |')
         L.append("")
@@ -122,7 +134,7 @@ L.append("React apps: `cd react-apps/<app> && npm install && npm start`.\n")
 
 L.append("## ➕ Add a project\n")
 L.append("1. Put the project in its category folder, with its own `index.html`.")
-L.append("2. Add an entry for it in `tools/projects.json`.")
+L.append("2. Add an entry for it in `tools/projects.json`. For a site that lives in its own repo, add it under Own Repos with `url` and `repo` instead of copying its code.")
 L.append("3. Run `python3 tools/build.py` to refresh the showcase data and this README.\n")
 
 L.append("## 🧬 History\n")
