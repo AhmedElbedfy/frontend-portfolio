@@ -1,8 +1,8 @@
 <p align="center"><img src="assets/img/favicon.svg" width="88" alt="Frontend Portfolio logo"></p>
 <h1 align="center">Frontend Portfolio</h1>
 <p align="center">
-  Every front-end project I built while learning, in one place: <strong>53 projects</strong>, <strong>51 live demos</strong>, grouped by where they came from.<br><br>
-  <a href="https://ahmedelbedfy.github.io/frontend-portfolio/"><strong>🌐 Open the showcase →</strong></a> &nbsp;·&nbsp; <a href="https://ahmedelbedfy.github.io/Ahmed/"><strong>📄 My résumé →</strong></a>
+  Every front-end project I built while learning, in one place: <strong>56 projects</strong>, <strong>54 live demos</strong>, grouped by where they came from.<br><br>
+  <a href="https://ahmedelbedfy.github.io/frontend-portfolio/"><strong>🌐 Open the showcase →</strong></a> &nbsp;·&nbsp; <a href="https://ahmedelbedfy.github.io/me/"><strong>🏠 My site →</strong></a> &nbsp;·&nbsp; <a href="https://ahmedelbedfy.github.io/Ahmed/"><strong>📄 My résumé →</strong></a>
 </p>
 
 ---
@@ -26,6 +26,8 @@ frontend-portfolio/
 ├── index.html                     # Showcase page (GitHub Pages home)
 ├── assets/                        # Showcase styles, script, favicon
 ├── tools/                         # projects.json + build.py (regenerates this README and the showcase data)
+├── client-work/                   # Client + Friend Work
+│   └── hisham-simple-cv/ (1 project)
 ├── courses/                       # Courses
 │   ├── route-frontend-diploma/    # Route Front-End Diploma (9)
 │   └── udacity-nanodegree/        # Udacity Front-End Nanodegree (3)
@@ -33,12 +35,23 @@ frontend-portfolio/
 │   ├── frontend-mentor/           # Frontend Mentor (4)
 │   └── 50-projects/               # 50 Projects Challenge (19)
 ├── templates/                     # Templates
-│   └── bondi-landing-page/, bootstrap-ninja/ … (2 projects)
+│   └── bondi-landing-page/, bootstrap-ninja/ (2 projects)
 ├── mini-projects/                 # Mini Projects
-│   └── simon-game/, drum-kit/, brick-paper-scissors/ … (10 projects)
+│   └── simon-game/, drum-kit/, brick-paper-scissors/ … (9 projects)
 └── react-apps/                    # React Apps
     └── e-commerce-v1/, note-keeper/, portfolio-v1/ … (6 projects)
 ```
+
+## 🤝 Client + Friend Work
+
+Real sites for real people, who also happen to be my friends. Paid in coffee, thank-yous and the occasional shawarma.
+
+| # | Project | What it is | Live demo | Code |
+|:-:|---|---|---|---|
+| 01 | **Hisham Simple CV** | One-page CV site I built for a client, Hisham Elamir | [https://ahmedelbedfy.github.io/frontend-portfolio/client-work/hisham-simple-cv/](https://ahmedelbedfy.github.io/frontend-portfolio/client-work/hisham-simple-cv/) | [`client-work/hisham-simple-cv`](client-work/hisham-simple-cv) |
+| 02 | **Ahmed Amr** | Recruiting page for an HR recruiter: job openings, team testimonials and contact | [https://ahmedelbedfy.github.io/client-sites/ahmed-amr/](https://ahmedelbedfy.github.io/client-sites/ahmed-amr/) | [`client-sites/ahmed-amr`](https://github.com/AhmedElbedfy/client-sites/tree/main/ahmed-amr) |
+| 03 | **Mahmoud Salah Taman** | Personal site for an HR business partner: experience, services and skills | [https://ahmedelbedfy.github.io/client-sites/mahmoud-taman/](https://ahmedelbedfy.github.io/client-sites/mahmoud-taman/) | [`client-sites/mahmoud-taman`](https://github.com/AhmedElbedfy/client-sites/tree/main/mahmoud-taman) |
+| 04 | **Ahmed Amer** | Personal site for an HR professional and career coach: services, testimonials and contact | [https://ahmedelbedfy.github.io/client-sites/ahmed-amer/](https://ahmedelbedfy.github.io/client-sites/ahmed-amer/) | [`client-sites/ahmed-amer`](https://github.com/AhmedElbedfy/client-sites/tree/main/ahmed-amer) |
 
 ## 🎓 Courses
 
@@ -130,8 +143,7 @@ Vanilla JavaScript games and small pages built while learning.
 | 06 | **Todo App** | Vanilla JavaScript to-do list | [https://ahmedelbedfy.github.io/frontend-portfolio/mini-projects/todo-app/](https://ahmedelbedfy.github.io/frontend-portfolio/mini-projects/todo-app/) | [`mini-projects/todo-app`](mini-projects/todo-app) |
 | 07 | **Pink Portfolio** | Personal front-end portfolio page | [https://ahmedelbedfy.github.io/frontend-portfolio/mini-projects/pink-portfolio/](https://ahmedelbedfy.github.io/frontend-portfolio/mini-projects/pink-portfolio/) | [`mini-projects/pink-portfolio`](mini-projects/pink-portfolio) |
 | 08 | **Little Lemon** | Restaurant landing page | [https://ahmedelbedfy.github.io/frontend-portfolio/mini-projects/little-lemon/](https://ahmedelbedfy.github.io/frontend-portfolio/mini-projects/little-lemon/) | [`mini-projects/little-lemon`](mini-projects/little-lemon) |
-| 09 | **Hisham Simple CV** | One-page CV site I built for a client, Hisham Elamir | [https://ahmedelbedfy.github.io/frontend-portfolio/mini-projects/hisham-simple-cv/](https://ahmedelbedfy.github.io/frontend-portfolio/mini-projects/hisham-simple-cv/) | [`mini-projects/hisham-simple-cv`](mini-projects/hisham-simple-cv) |
-| 10 | **Error 404** | Custom 404 error page | [https://ahmedelbedfy.github.io/frontend-portfolio/mini-projects/error-404/](https://ahmedelbedfy.github.io/frontend-portfolio/mini-projects/error-404/) | [`mini-projects/error-404`](mini-projects/error-404) |
+| 09 | **Error 404** | Custom 404 error page | [https://ahmedelbedfy.github.io/frontend-portfolio/mini-projects/error-404/](https://ahmedelbedfy.github.io/frontend-portfolio/mini-projects/error-404/) | [`mini-projects/error-404`](mini-projects/error-404) |
 
 ## ⚛️ React Apps
 

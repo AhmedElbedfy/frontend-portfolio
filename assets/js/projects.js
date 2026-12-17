@@ -92,6 +92,90 @@ window.PORTFOLIO = {
   "resume": "https://ahmedelbedfy.github.io/Ahmed/",
   "categories": [
     {
+      "id": "client-work",
+      "title": "Client + Friend Work",
+      "icon": "🤝",
+      "blurb": "Real sites for real people, who also happen to be my friends. Paid in coffee, thank-yous and the occasional shawarma.",
+      "groups": [
+        {
+          "id": "client-sites",
+          "title": "Client + Friend Work",
+          "path": "client-work",
+          "projects": [
+            {
+              "title": "Hisham Simple CV",
+              "path": "hisham-simple-cv",
+              "desc": "One-page CV site I built for a client, Hisham Elamir",
+              "tags": [
+                "HTML",
+                "CSS",
+                "Client work"
+              ],
+              "client": true,
+              "full": "client-work/hisham-simple-cv",
+              "live": true,
+              "code": "https://github.com/AhmedElbedfy/frontend-portfolio/tree/main/client-work/hisham-simple-cv",
+              "url": "client-work/hisham-simple-cv/"
+            },
+            {
+              "title": "Ahmed Amr",
+              "path": "ahmed-amr",
+              "desc": "Recruiting page for an HR recruiter: job openings, team testimonials and contact",
+              "tags": [
+                "HTML",
+                "CSS",
+                "JS",
+                "Client work"
+              ],
+              "url": "https://ahmedelbedfy.github.io/client-sites/ahmed-amr/",
+              "repo": "https://github.com/AhmedElbedfy/client-sites/tree/main/ahmed-amr",
+              "client": true,
+              "full": "client-work/ahmed-amr",
+              "live": true,
+              "external": true,
+              "code": "https://github.com/AhmedElbedfy/client-sites/tree/main/ahmed-amr"
+            },
+            {
+              "title": "Mahmoud Salah Taman",
+              "path": "mahmoud-taman",
+              "desc": "Personal site for an HR business partner: experience, services and skills",
+              "tags": [
+                "HTML",
+                "CSS",
+                "JS",
+                "Client work"
+              ],
+              "url": "https://ahmedelbedfy.github.io/client-sites/mahmoud-taman/",
+              "repo": "https://github.com/AhmedElbedfy/client-sites/tree/main/mahmoud-taman",
+              "client": true,
+              "full": "client-work/mahmoud-taman",
+              "live": true,
+              "external": true,
+              "code": "https://github.com/AhmedElbedfy/client-sites/tree/main/mahmoud-taman"
+            },
+            {
+              "title": "Ahmed Amer",
+              "path": "ahmed-amer",
+              "desc": "Personal site for an HR professional and career coach: services, testimonials and contact",
+              "tags": [
+                "HTML",
+                "CSS",
+                "JS",
+                "Client work"
+              ],
+              "url": "https://ahmedelbedfy.github.io/client-sites/ahmed-amer/",
+              "repo": "https://github.com/AhmedElbedfy/client-sites/tree/main/ahmed-amer",
+              "client": true,
+              "full": "client-work/ahmed-amer",
+              "live": true,
+              "external": true,
+              "code": "https://github.com/AhmedElbedfy/client-sites/tree/main/ahmed-amer"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "courses",
       "title": "Courses",
       "icon": "🎓",
@@ -741,21 +825,6 @@ window.PORTFOLIO = {
               "url": "mini-projects/little-lemon/"
             },
             {
-              "title": "Hisham Simple CV",
-              "path": "hisham-simple-cv",
-              "desc": "One-page CV site I built for a client, Hisham Elamir",
-              "tags": [
-                "HTML",
-                "CSS",
-                "Client work"
-              ],
-              "client": true,
-              "full": "mini-projects/hisham-simple-cv",
-              "live": true,
-              "code": "https://github.com/AhmedElbedfy/frontend-portfolio/tree/main/mini-projects/hisham-simple-cv",
-              "url": "mini-projects/hisham-simple-cv/"
-            },
-            {
               "title": "Error 404",
               "path": "error-404",
               "desc": "Custom 404 error page",
@@ -875,9 +944,10 @@ window.PORTFOLIO = {
       ]
     }
   ],
+  "site": "https://ahmedelbedfy.github.io/me/",
   "stats": {
-    "projects": 53,
-    "live": 51,
-    "categories": 5
+    "projects": 56,
+    "live": 54,
+    "categories": 6
   }
 };

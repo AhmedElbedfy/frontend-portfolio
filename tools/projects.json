@@ -24,6 +24,74 @@
   "resume": "https://ahmedelbedfy.github.io/Ahmed/",
   "categories": [
     {
+      "id": "client-work",
+      "title": "Client + Friend Work",
+      "icon": "🤝",
+      "blurb": "Real sites for real people, who also happen to be my friends. Paid in coffee, thank-yous and the occasional shawarma.",
+      "groups": [
+        {
+          "id": "client-sites",
+          "title": "Client + Friend Work",
+          "path": "client-work",
+          "projects": [
+            {
+              "title": "Hisham Simple CV",
+              "path": "hisham-simple-cv",
+              "desc": "One-page CV site I built for a client, Hisham Elamir",
+              "tags": [
+                "HTML",
+                "CSS",
+                "Client work"
+              ],
+              "client": true
+            },
+            {
+              "title": "Ahmed Amr",
+              "path": "ahmed-amr",
+              "desc": "Recruiting page for an HR recruiter: job openings, team testimonials and contact",
+              "tags": [
+                "HTML",
+                "CSS",
+                "JS",
+                "Client work"
+              ],
+              "url": "https://ahmedelbedfy.github.io/client-sites/ahmed-amr/",
+              "repo": "https://github.com/AhmedElbedfy/client-sites/tree/main/ahmed-amr",
+              "client": true
+            },
+            {
+              "title": "Mahmoud Salah Taman",
+              "path": "mahmoud-taman",
+              "desc": "Personal site for an HR business partner: experience, services and skills",
+              "tags": [
+                "HTML",
+                "CSS",
+                "JS",
+                "Client work"
+              ],
+              "url": "https://ahmedelbedfy.github.io/client-sites/mahmoud-taman/",
+              "repo": "https://github.com/AhmedElbedfy/client-sites/tree/main/mahmoud-taman",
+              "client": true
+            },
+            {
+              "title": "Ahmed Amer",
+              "path": "ahmed-amer",
+              "desc": "Personal site for an HR professional and career coach: services, testimonials and contact",
+              "tags": [
+                "HTML",
+                "CSS",
+                "JS",
+                "Client work"
+              ],
+              "url": "https://ahmedelbedfy.github.io/client-sites/ahmed-amer/",
+              "repo": "https://github.com/AhmedElbedfy/client-sites/tree/main/ahmed-amer",
+              "client": true
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "courses",
       "title": "Courses",
       "icon": "🎓",
@@ -492,17 +560,6 @@
               ]
             },
             {
-              "title": "Hisham Simple CV",
-              "path": "hisham-simple-cv",
-              "desc": "One-page CV site I built for a client, Hisham Elamir",
-              "tags": [
-                "HTML",
-                "CSS",
-                "Client work"
-              ],
-              "client": true
-            },
-            {
               "title": "Error 404",
               "path": "error-404",
               "desc": "Custom 404 error page",
@@ -591,5 +648,6 @@
         }
       ]
     }
-  ]
+  ],
+  "site": "https://ahmedelbedfy.github.io/me/"
 }
