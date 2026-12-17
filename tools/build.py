@@ -58,7 +58,8 @@ L.append('<h1 align="center">Frontend Portfolio</h1>')
 L.append('<p align="center">')
 L.append(f'  Every front-end project I built while learning, in one place: <strong>{total} projects</strong>, '
          f'<strong>{live_total} live demos</strong>, grouped by where they came from.<br><br>')
-L.append(f'  <a href="{SITE}/"><strong>🌐 Open the showcase →</strong></a>')
+L.append(f'  <a href="{SITE}/"><strong>🌐 Open the showcase →</strong></a>'
+         + (f' &nbsp;·&nbsp; <a href="{data["resume"]}"><strong>📄 My résumé →</strong></a>' if data.get("resume") else ""))
 L.append('</p>\n\n---\n')
 
 if featured:
@@ -134,7 +135,7 @@ L.append("React apps: `cd react-apps/<app> && npm install && npm start`.\n")
 
 L.append("## ➕ Add a project\n")
 L.append("1. Put the project in its category folder, with its own `index.html`.")
-L.append("2. Add an entry for it in `tools/projects.json`. For a site that lives in its own repo, add it under Own Repos with `url` and `repo` instead of copying its code.")
+L.append("2. Add an entry for it in `tools/projects.json`.")
 L.append("3. Run `python3 tools/build.py` to refresh the showcase data and this README.\n")
 
 L.append("## 🧬 History\n")

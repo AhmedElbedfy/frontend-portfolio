@@ -76,6 +76,7 @@
     }
     preview.appendChild(el("span", { class: "badge", text: p.live ? "Live" : "Code" }));
     if (p.featured && !big) preview.appendChild(el("span", { class: "badge star", text: "★ Featured" }));
+    else if (p.client) preview.appendChild(el("span", { class: "badge client", text: "Client work" }));
 
     var tags = el("div", { class: "tags" }, p.tags.map(function (t) { return el("span", { class: "tag", text: t }); }));
     var actions = el("div", { class: "actions" }, [

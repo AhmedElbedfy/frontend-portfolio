@@ -1,8 +1,8 @@
 <p align="center"><img src="assets/img/favicon.svg" width="88" alt="Frontend Portfolio logo"></p>
 <h1 align="center">Frontend Portfolio</h1>
 <p align="center">
-  Every front-end project I built while learning, in one place: <strong>54 projects</strong>, <strong>52 live demos</strong>, grouped by where they came from.<br><br>
-  <a href="https://ahmedelbedfy.github.io/frontend-portfolio/"><strong>🌐 Open the showcase →</strong></a>
+  Every front-end project I built while learning, in one place: <strong>53 projects</strong>, <strong>51 live demos</strong>, grouped by where they came from.<br><br>
+  <a href="https://ahmedelbedfy.github.io/frontend-portfolio/"><strong>🌐 Open the showcase →</strong></a> &nbsp;·&nbsp; <a href="https://ahmedelbedfy.github.io/Ahmed/"><strong>📄 My résumé →</strong></a>
 </p>
 
 ---
@@ -130,7 +130,7 @@ Vanilla JavaScript games and small pages built while learning.
 | 06 | **Todo App** | Vanilla JavaScript to-do list | [https://ahmedelbedfy.github.io/frontend-portfolio/mini-projects/todo-app/](https://ahmedelbedfy.github.io/frontend-portfolio/mini-projects/todo-app/) | [`mini-projects/todo-app`](mini-projects/todo-app) |
 | 07 | **Pink Portfolio** | Personal front-end portfolio page | [https://ahmedelbedfy.github.io/frontend-portfolio/mini-projects/pink-portfolio/](https://ahmedelbedfy.github.io/frontend-portfolio/mini-projects/pink-portfolio/) | [`mini-projects/pink-portfolio`](mini-projects/pink-portfolio) |
 | 08 | **Little Lemon** | Restaurant landing page | [https://ahmedelbedfy.github.io/frontend-portfolio/mini-projects/little-lemon/](https://ahmedelbedfy.github.io/frontend-portfolio/mini-projects/little-lemon/) | [`mini-projects/little-lemon`](mini-projects/little-lemon) |
-| 09 | **Hisham Simple CV** | One-page CV site | [https://ahmedelbedfy.github.io/frontend-portfolio/mini-projects/hisham-simple-cv/](https://ahmedelbedfy.github.io/frontend-portfolio/mini-projects/hisham-simple-cv/) | [`mini-projects/hisham-simple-cv`](mini-projects/hisham-simple-cv) |
+| 09 | **Hisham Simple CV** | One-page CV site I built for a client, Hisham Elamir | [https://ahmedelbedfy.github.io/frontend-portfolio/mini-projects/hisham-simple-cv/](https://ahmedelbedfy.github.io/frontend-portfolio/mini-projects/hisham-simple-cv/) | [`mini-projects/hisham-simple-cv`](mini-projects/hisham-simple-cv) |
 | 10 | **Error 404** | Custom 404 error page | [https://ahmedelbedfy.github.io/frontend-portfolio/mini-projects/error-404/](https://ahmedelbedfy.github.io/frontend-portfolio/mini-projects/error-404/) | [`mini-projects/error-404`](mini-projects/error-404) |
 
 ## ⚛️ React Apps
@@ -147,14 +147,6 @@ Create React App projects, built so they run in the browser.
 | 04 | **TRVL** | Travel landing site with video hero | [https://ahmedelbedfy.github.io/frontend-portfolio/react-apps/trvl/live/](https://ahmedelbedfy.github.io/frontend-portfolio/react-apps/trvl/live/) | [`react-apps/trvl`](react-apps/trvl) |
 | 05 | **MyReads** | Bookshelf app to sort books into shelves and search for more | [https://ahmedelbedfy.github.io/frontend-portfolio/react-apps/myreads/live/](https://ahmedelbedfy.github.io/frontend-portfolio/react-apps/myreads/live/) | [`react-apps/myreads`](react-apps/myreads) |
 | 06 | **Would You Rather** | Polling game with login, new questions and a leaderboard | [https://ahmedelbedfy.github.io/frontend-portfolio/react-apps/would-you-rather/live/](https://ahmedelbedfy.github.io/frontend-portfolio/react-apps/would-you-rather/live/) | [`react-apps/would-you-rather`](react-apps/would-you-rather) |
-
-## 🔗 Own Repos
-
-Sites that live in their own repos. They're linked here, and their code stays where it is.
-
-| # | Project | What it is | Live demo | Code |
-|:-:|---|---|---|---|
-| 01 | **Ahmed Khaled Résumé** | One-page résumé: role, career, certifications and projects, in light and dark mode | [https://ahmedelbedfy.github.io/Ahmed/](https://ahmedelbedfy.github.io/Ahmed/) | [`Ahmed` repo](https://github.com/AhmedElbedfy/Ahmed) |
 
 ## 🛠️ Built with
 
@@ -177,7 +169,7 @@ React apps: `cd react-apps/<app> && npm install && npm start`.
 ## ➕ Add a project
 
 1. Put the project in its category folder, with its own `index.html`.
-2. Add an entry for it in `tools/projects.json`. For a site that lives in its own repo, add it under Own Repos with `url` and `repo` instead of copying its code.
+2. Add an entry for it in `tools/projects.json`.
 3. Run `python3 tools/build.py` to refresh the showcase data and this README.
 
 ## 🧬 History

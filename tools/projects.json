@@ -21,6 +21,7 @@
       "pitch": "Bill splitter that updates as you type, with input checks and a reset."
     }
   ],
+  "resume": "https://ahmedelbedfy.github.io/Ahmed/",
   "categories": [
     {
       "id": "courses",
@@ -493,11 +494,13 @@
             {
               "title": "Hisham Simple CV",
               "path": "hisham-simple-cv",
-              "desc": "One-page CV site",
+              "desc": "One-page CV site I built for a client, Hisham Elamir",
               "tags": [
                 "HTML",
-                "CSS"
-              ]
+                "CSS",
+                "Client work"
+              ],
+              "client": true
             },
             {
               "title": "Error 404",
@@ -583,33 +586,6 @@
                 "Router"
               ],
               "livePath": "live"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "linked",
-      "title": "Own Repos",
-      "icon": "🔗",
-      "external": true,
-      "blurb": "Sites that live in their own repos. They're linked here, and their code stays where it is.",
-      "groups": [
-        {
-          "id": "linked-sites",
-          "title": "Own Repos",
-          "path": "linked",
-          "projects": [
-            {
-              "title": "Ahmed Khaled Résumé",
-              "path": "Ahmed",
-              "desc": "One-page résumé: role, career, certifications and projects, in light and dark mode",
-              "tags": [
-                "HTML",
-                "CSS"
-              ],
-              "url": "https://ahmedelbedfy.github.io/Ahmed/",
-              "repo": "https://github.com/AhmedElbedfy/Ahmed"
             }
           ]
         }
