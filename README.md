@@ -27,7 +27,7 @@ frontend-portfolio/
 ├── assets/                        # Showcase styles, script, favicon
 ├── tools/                         # projects.json + build.py (regenerates this README and the showcase data)
 ├── client-work/                   # Client + Friend Work
-│   └── hisham-simple-cv/ (1 project)
+│   └── (redirects only: these projects live in their own repos)
 ├── courses/                       # Courses
 │   ├── route-frontend-diploma/    # Route Front-End Diploma (9)
 │   └── udacity-nanodegree/        # Udacity Front-End Nanodegree (3)
@@ -48,10 +48,10 @@ Real sites for real people, who also happen to be my friends. Paid in coffee, th
 
 | # | Project | What it is | Live demo | Code |
 |:-:|---|---|---|---|
-| 01 | **Hisham Simple CV** | One-page CV for an AI architect: career timeline, publications, books, certifications and recommendations | [https://ahmedelbedfy.github.io/frontend-portfolio/client-work/hisham-simple-cv/](https://ahmedelbedfy.github.io/frontend-portfolio/client-work/hisham-simple-cv/) | [`client-work/hisham-simple-cv`](client-work/hisham-simple-cv) |
-| 02 | **Ahmed Amr** | Recruiting page for an HR recruiter: job openings, team testimonials and contact | [https://ahmedelbedfy.github.io/client-sites/ahmed-amr/](https://ahmedelbedfy.github.io/client-sites/ahmed-amr/) | [`client-sites/ahmed-amr`](https://github.com/AhmedElbedfy/client-sites/tree/main/ahmed-amr) |
-| 03 | **Mahmoud Salah Taman** | Personal site for an HR business partner: experience, services and skills | [https://ahmedelbedfy.github.io/client-sites/mahmoud-taman/](https://ahmedelbedfy.github.io/client-sites/mahmoud-taman/) | [`client-sites/mahmoud-taman`](https://github.com/AhmedElbedfy/client-sites/tree/main/mahmoud-taman) |
-| 04 | **Ahmed Amer** | Personal site for a talent acquisition specialist: career path, certifications, recommendations and contact | [https://ahmedelbedfy.github.io/client-sites/ahmed-amer/](https://ahmedelbedfy.github.io/client-sites/ahmed-amer/) | [`client-sites/ahmed-amer`](https://github.com/AhmedElbedfy/client-sites/tree/main/ahmed-amer) |
+| 01 | **Ahmed Amr** | Recruiting page for an HR recruiter: job openings, team testimonials and contact | [https://ahmedelbedfy.github.io/client-sites/ahmed-amr/](https://ahmedelbedfy.github.io/client-sites/ahmed-amr/) | [`client-sites/ahmed-amr`](https://github.com/AhmedElbedfy/client-sites/tree/main/ahmed-amr) |
+| 02 | **Mahmoud Salah Taman** | Personal site for an HR business partner: experience, services and skills | [https://ahmedelbedfy.github.io/client-sites/mahmoud-taman/](https://ahmedelbedfy.github.io/client-sites/mahmoud-taman/) | [`client-sites/mahmoud-taman`](https://github.com/AhmedElbedfy/client-sites/tree/main/mahmoud-taman) |
+| 03 | **Ahmed Amer** | Personal site for a talent acquisition specialist: career path, certifications, recommendations and contact | [https://ahmedelbedfy.github.io/client-sites/ahmed-amer/](https://ahmedelbedfy.github.io/client-sites/ahmed-amer/) | [`client-sites/ahmed-amer`](https://github.com/AhmedElbedfy/client-sites/tree/main/ahmed-amer) |
+| 04 | **Hisham El-Amir** | CV site for an AI architect: career timeline, publications, books, certifications and recommendations | [https://ahmedelbedfy.github.io/client-sites/hisham-elamir/](https://ahmedelbedfy.github.io/client-sites/hisham-elamir/) | [`client-sites/hisham-elamir`](https://github.com/AhmedElbedfy/client-sites/tree/main/hisham-elamir) |
 
 ## 🎓 Courses
 

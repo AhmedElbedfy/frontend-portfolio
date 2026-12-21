@@ -35,18 +35,6 @@
           "path": "client-work",
           "projects": [
             {
-              "title": "Hisham Simple CV",
-              "path": "hisham-simple-cv",
-              "desc": "One-page CV for an AI architect: career timeline, publications, books, certifications and recommendations",
-              "tags": [
-                "HTML",
-                "CSS",
-                "JavaScript",
-                "Client work"
-              ],
-              "client": true
-            },
-            {
               "title": "Ahmed Amr",
               "path": "ahmed-amr",
               "desc": "Recruiting page for an HR recruiter: job openings, team testimonials and contact",
@@ -86,6 +74,20 @@
               ],
               "url": "https://ahmedelbedfy.github.io/client-sites/ahmed-amer/",
               "repo": "https://github.com/AhmedElbedfy/client-sites/tree/main/ahmed-amer",
+              "client": true
+            },
+            {
+              "title": "Hisham El-Amir",
+              "path": "hisham-elamir",
+              "desc": "CV site for an AI architect: career timeline, publications, books, certifications and recommendations",
+              "tags": [
+                "HTML",
+                "CSS",
+                "JS",
+                "Client work"
+              ],
+              "url": "https://ahmedelbedfy.github.io/client-sites/hisham-elamir/",
+              "repo": "https://github.com/AhmedElbedfy/client-sites/tree/main/hisham-elamir",
               "client": true
             }
           ]
