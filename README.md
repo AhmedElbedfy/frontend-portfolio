@@ -51,7 +51,7 @@ Real sites for real people, who also happen to be my friends. Paid in coffee, th
 | 01 | **Hisham Simple CV** | One-page CV site I built for a client, Hisham Elamir | [https://ahmedelbedfy.github.io/frontend-portfolio/client-work/hisham-simple-cv/](https://ahmedelbedfy.github.io/frontend-portfolio/client-work/hisham-simple-cv/) | [`client-work/hisham-simple-cv`](client-work/hisham-simple-cv) |
 | 02 | **Ahmed Amr** | Recruiting page for an HR recruiter: job openings, team testimonials and contact | [https://ahmedelbedfy.github.io/client-sites/ahmed-amr/](https://ahmedelbedfy.github.io/client-sites/ahmed-amr/) | [`client-sites/ahmed-amr`](https://github.com/AhmedElbedfy/client-sites/tree/main/ahmed-amr) |
 | 03 | **Mahmoud Salah Taman** | Personal site for an HR business partner: experience, services and skills | [https://ahmedelbedfy.github.io/client-sites/mahmoud-taman/](https://ahmedelbedfy.github.io/client-sites/mahmoud-taman/) | [`client-sites/mahmoud-taman`](https://github.com/AhmedElbedfy/client-sites/tree/main/mahmoud-taman) |
-| 04 | **Ahmed Amer** | Personal site for an HR professional and career coach: services, testimonials and contact | [https://ahmedelbedfy.github.io/client-sites/ahmed-amer/](https://ahmedelbedfy.github.io/client-sites/ahmed-amer/) | [`client-sites/ahmed-amer`](https://github.com/AhmedElbedfy/client-sites/tree/main/ahmed-amer) |
+| 04 | **Ahmed Amer** | Personal site for a talent acquisition specialist: career path, certifications, recommendations and contact | [https://ahmedelbedfy.github.io/client-sites/ahmed-amer/](https://ahmedelbedfy.github.io/client-sites/ahmed-amer/) | [`client-sites/ahmed-amer`](https://github.com/AhmedElbedfy/client-sites/tree/main/ahmed-amer) |
 
 ## 🎓 Courses
 
