@@ -103,22 +103,6 @@ window.PORTFOLIO = {
           "path": "client-work",
           "projects": [
             {
-              "title": "Hisham Simple CV",
-              "path": "hisham-simple-cv",
-              "desc": "One-page CV for an AI architect: career timeline, publications, books, certifications and recommendations",
-              "tags": [
-                "HTML",
-                "CSS",
-                "JavaScript",
-                "Client work"
-              ],
-              "client": true,
-              "full": "client-work/hisham-simple-cv",
-              "live": true,
-              "code": "https://github.com/AhmedElbedfy/frontend-portfolio/tree/main/client-work/hisham-simple-cv",
-              "url": "client-work/hisham-simple-cv/"
-            },
-            {
               "title": "Ahmed Amr",
               "path": "ahmed-amr",
               "desc": "Recruiting page for an HR recruiter: job openings, team testimonials and contact",
@@ -171,6 +155,24 @@ window.PORTFOLIO = {
               "live": true,
               "external": true,
               "code": "https://github.com/AhmedElbedfy/client-sites/tree/main/ahmed-amer"
+            },
+            {
+              "title": "Hisham El-Amir",
+              "path": "hisham-elamir",
+              "desc": "CV site for an AI architect: career timeline, publications, books, certifications and recommendations",
+              "tags": [
+                "HTML",
+                "CSS",
+                "JS",
+                "Client work"
+              ],
+              "url": "https://ahmedelbedfy.github.io/client-sites/hisham-elamir/",
+              "repo": "https://github.com/AhmedElbedfy/client-sites/tree/main/hisham-elamir",
+              "client": true,
+              "full": "client-work/hisham-elamir",
+              "live": true,
+              "external": true,
+              "code": "https://github.com/AhmedElbedfy/client-sites/tree/main/hisham-elamir"
             }
           ]
         }
