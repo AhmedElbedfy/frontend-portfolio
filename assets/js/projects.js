@@ -105,10 +105,11 @@ window.PORTFOLIO = {
             {
               "title": "Hisham Simple CV",
               "path": "hisham-simple-cv",
-              "desc": "One-page CV site I built for a client, Hisham Elamir",
+              "desc": "One-page CV for an AI architect: career timeline, publications, books, certifications and recommendations",
               "tags": [
                 "HTML",
                 "CSS",
+                "JavaScript",
                 "Client work"
               ],
               "client": true,
