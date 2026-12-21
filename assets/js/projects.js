@@ -156,7 +156,7 @@ window.PORTFOLIO = {
             {
               "title": "Ahmed Amer",
               "path": "ahmed-amer",
-              "desc": "Personal site for an HR professional and career coach: services, testimonials and contact",
+              "desc": "Personal site for a talent acquisition specialist: career path, certifications, recommendations and contact",
               "tags": [
                 "HTML",
                 "CSS",
