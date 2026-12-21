@@ -157,7 +157,7 @@ window.PORTFOLIO = {
               "code": "https://github.com/AhmedElbedfy/client-sites/tree/main/ahmed-amer"
             },
             {
-              "title": "Hisham El-Amir",
+              "title": "Hisham Elamir",
               "path": "hisham-elamir",
               "desc": "CV site for an AI architect: career timeline, publications, books, certifications and recommendations",
               "tags": [
