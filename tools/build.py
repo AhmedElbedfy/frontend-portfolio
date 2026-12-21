@@ -96,8 +96,12 @@ for ci, cat in enumerate(tree_cats):
             L.append(f'{pre}{"└──" if lg else "├──"} {name:<27}# {g["title"]} ({len(g["projects"])})')
     else:
         names = [p["path"] + "/" for g in groups for p in g["projects"] if not p.get("external")]
-        more = " …" if len(names) > 3 else ""
-        L.append(f'{pre}└── {", ".join(names[:3])}{more} ({len(names)} project{"s" if len(names) != 1 else ""})')
+        if names:
+            more = " …" if len(names) > 3 else ""
+            L.append(f'{pre}└── {", ".join(names[:3])}{more} ({len(names)} project{"s" if len(names) != 1 else ""})')
+        else:
+            # Every project here lives in its own repo; only old-path redirects stay in this folder.
+            L.append(f'{pre}└── (redirects only: these projects live in their own repos)')
 L.append("```\n")
 
 for cat in cats:
