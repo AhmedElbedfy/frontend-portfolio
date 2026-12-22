@@ -167,6 +167,16 @@ Create React App projects, built so they run in the browser.
 - **Vanilla JavaScript** (DOM, events, `fetch`, Web Audio), **jQuery**
 - **React** (Create React App), **Node.js / Express**
 
+## 📈 Visitor stats
+
+Page views are counted with **GoatCounter** (dashboard: <https://ahmedelbedfy.goatcounter.com>, the same one as the personal site). Each page has one script tag before `</body>`.
+
+- **Privacy:** no cookies and no unique IDs are stored in the visitor's browser.
+- **Bots:** GoatCounter ignores bots and crawlers that say they are bots. A bot disguised as a normal browser can still be counted.
+- **Outbound calls:** `https://gc.zgo.at/count.js` (script) and `https://ahmedelbedfy.goatcounter.com/count` (count). With a Content-Security-Policy, allow `script-src https://gc.zgo.at` and `connect-src`/`img-src https://ahmedelbedfy.goatcounter.com`.
+- **Not tagged:** the React `public/index.html` source templates, and the two Hisham CV pages, because they are client work.
+- **New pages:** paste the same tag before `</body>`, as in any existing page.
+
 ## 💻 Run locally
 
 ```bash
