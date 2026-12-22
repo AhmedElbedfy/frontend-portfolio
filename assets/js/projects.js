@@ -123,7 +123,7 @@ window.PORTFOLIO = {
             {
               "title": "Mahmoud Salah Taman",
               "path": "mahmoud-taman",
-              "desc": "Personal site for an HR business partner: experience, services and skills",
+              "desc": "Personal site for a talent management specialist: career chart, services, certifications and skills",
               "tags": [
                 "HTML",
                 "CSS",
