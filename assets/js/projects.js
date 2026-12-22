@@ -105,7 +105,7 @@ window.PORTFOLIO = {
             {
               "title": "Ahmed Amr",
               "path": "ahmed-amr",
-              "desc": "Recruiting page for an HR recruiter: job openings, team testimonials and contact",
+              "desc": "Personal site for a recruiter and recruitment trainer: career path, HR diploma, skills and contact",
               "tags": [
                 "HTML",
                 "CSS",
