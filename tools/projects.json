@@ -89,6 +89,20 @@
               "url": "https://ahmedelbedfy.github.io/client-sites/hisham-elamir/",
               "repo": "https://github.com/AhmedElbedfy/client-sites/tree/main/hisham-elamir",
               "client": true
+            },
+            {
+              "title": "Baher Sallam",
+              "path": "baher-sallam",
+              "desc": "Personal site for an IT system administrator: toolkit, career steps, certifications, skills and a recommendation",
+              "tags": [
+                "HTML",
+                "CSS",
+                "JS",
+                "Client work"
+              ],
+              "url": "https://ahmedelbedfy.github.io/client-sites/baher-sallam/",
+              "repo": "https://github.com/AhmedElbedfy/client-sites/tree/main/baher-sallam",
+              "client": true
             }
           ]
         }

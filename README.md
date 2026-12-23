@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/img/favicon.svg" width="88" alt="Frontend Portfolio logo"></p>
 <h1 align="center">Frontend Portfolio</h1>
 <p align="center">
-  Every front-end project I built while learning, in one place: <strong>56 projects</strong>, <strong>54 live demos</strong>, grouped by where they came from.<br><br>
+  Every front-end project I built while learning, in one place: <strong>57 projects</strong>, <strong>55 live demos</strong>, grouped by where they came from.<br><br>
   <a href="https://ahmedelbedfy.github.io/frontend-portfolio/"><strong>🌐 Open the showcase →</strong></a> &nbsp;·&nbsp; <a href="https://ahmedelbedfy.github.io/me/"><strong>🏠 My site →</strong></a> &nbsp;·&nbsp; <a href="https://ahmedelbedfy.github.io/Ahmed/"><strong>📄 My résumé →</strong></a>
 </p>
 
@@ -52,6 +52,7 @@ Real sites for real people, who also happen to be my friends. Paid in coffee, th
 | 02 | **Mahmoud Salah Taman** | Personal site for a talent management specialist: career chart, services, certifications and skills | [https://ahmedelbedfy.github.io/client-sites/mahmoud-taman/](https://ahmedelbedfy.github.io/client-sites/mahmoud-taman/) | [`client-sites/mahmoud-taman`](https://github.com/AhmedElbedfy/client-sites/tree/main/mahmoud-taman) |
 | 03 | **Ahmed Amer** | Personal site for a talent acquisition specialist: career path, certifications, recommendations and contact | [https://ahmedelbedfy.github.io/client-sites/ahmed-amer/](https://ahmedelbedfy.github.io/client-sites/ahmed-amer/) | [`client-sites/ahmed-amer`](https://github.com/AhmedElbedfy/client-sites/tree/main/ahmed-amer) |
 | 04 | **Hisham Elamir** | CV site for an AI architect: career timeline, publications, books, certifications and recommendations | [https://ahmedelbedfy.github.io/client-sites/hisham-elamir/](https://ahmedelbedfy.github.io/client-sites/hisham-elamir/) | [`client-sites/hisham-elamir`](https://github.com/AhmedElbedfy/client-sites/tree/main/hisham-elamir) |
+| 05 | **Baher Sallam** | Personal site for an IT system administrator: toolkit, career steps, certifications, skills and a recommendation | [https://ahmedelbedfy.github.io/client-sites/baher-sallam/](https://ahmedelbedfy.github.io/client-sites/baher-sallam/) | [`client-sites/baher-sallam`](https://github.com/AhmedElbedfy/client-sites/tree/main/baher-sallam) |
 
 ## 🎓 Courses
 

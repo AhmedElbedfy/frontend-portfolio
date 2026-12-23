@@ -173,6 +173,24 @@ window.PORTFOLIO = {
               "live": true,
               "external": true,
               "code": "https://github.com/AhmedElbedfy/client-sites/tree/main/hisham-elamir"
+            },
+            {
+              "title": "Baher Sallam",
+              "path": "baher-sallam",
+              "desc": "Personal site for an IT system administrator: toolkit, career steps, certifications, skills and a recommendation",
+              "tags": [
+                "HTML",
+                "CSS",
+                "JS",
+                "Client work"
+              ],
+              "url": "https://ahmedelbedfy.github.io/client-sites/baher-sallam/",
+              "repo": "https://github.com/AhmedElbedfy/client-sites/tree/main/baher-sallam",
+              "client": true,
+              "full": "client-work/baher-sallam",
+              "live": true,
+              "external": true,
+              "code": "https://github.com/AhmedElbedfy/client-sites/tree/main/baher-sallam"
             }
           ]
         }
@@ -949,8 +967,8 @@ window.PORTFOLIO = {
   ],
   "site": "https://ahmedelbedfy.github.io/me/",
   "stats": {
-    "projects": 56,
-    "live": 54,
+    "projects": 57,
+    "live": 55,
     "categories": 6
   }
 };
