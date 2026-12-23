@@ -177,7 +177,7 @@ window.PORTFOLIO = {
             {
               "title": "Baher Sallam",
               "path": "baher-sallam",
-              "desc": "Personal site for an IT system administrator: toolkit, career steps, certifications and a recommendation",
+              "desc": "Personal site for an IT system administrator: toolkit, career steps, certifications, skills and a recommendation",
               "tags": [
                 "HTML",
                 "CSS",
