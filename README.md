@@ -178,6 +178,15 @@ Page views are counted with **GoatCounter** (dashboard: <https://ahmedelbedfy.go
 - **Not tagged:** the React `public/index.html` source templates, and the two Hisham CV pages, because they are client work.
 - **New pages:** paste the same tag before `</body>`, as in any existing page.
 
+### Athar
+
+Visits are also counted by **Athar**, my own cookie-less analytics app (<https://athar.ahmed-khaled-hussain.workers.dev>, sign in to see it). The account script tag sits right after the GoatCounter tag before `</body>` on every page. It uses the account key in `data-account`, and Athar files every page on `ahmedelbedfy.github.io` under the same Athar site, split by path.
+
+- **Privacy:** no cookies, no unique IDs and no fingerprinting. The script only reads one local setting, `athar-ignore`, which stops counting in your own browser.
+- **Outbound calls:** `https://athar.ahmed-khaled-hussain.workers.dev/a.js` (script) and `https://athar.ahmed-khaled-hussain.workers.dev/count` (count). With a Content-Security-Policy, allow `script-src` and `connect-src https://athar.ahmed-khaled-hussain.workers.dev`.
+- **Visits from localhost** are not counted.
+- **Remove:** delete the Athar script tag from every page.
+
 ## 💻 Run locally
 
 ```bash
